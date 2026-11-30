@@ -397,22 +397,22 @@
     {
       "id": "questionnaires",
       "niveau": 2,
-      "public": "Qualité, conformité, RSE",
-      "titre": "Vos clients vous envoient leurs questionnaires",
-      "accroche": "Sécurité, RSE, achats responsables. Chacun redemande la même chose autrement, et chacun repart d'une page blanche.",
-      "mecanisme": "Un agent qui retrouve ce que vous avez déjà répondu à une question équivalente, propose la réponse avec sa source, et met à part celles qui n'ont pas d'antécédent.",
+      "public": "Direction commerciale, technique et conformité",
+      "titre": "Vos experts répondent aux mêmes questions commerciales",
+      "accroche": "Les réponses existent dans la documentation et les dossiers précédents. Les retrouver, vérifier leur portée et faire trancher les exceptions mobilise encore vos experts.",
+      "mecanisme": "Le workflow prépare les réponses avec leurs sources, signale les versions périmées et les contradictions, puis soumet les points ouverts à la bonne personne. Les engagements restent validés par un humain.",
       "mesure": [
-        "Le temps passé par questionnaire",
-        "La part des réponses réutilisées plutôt que réécrites"
+        "Le temps de préparation et de revue par questionnaire",
+        "Les corrections et la part des réponses avec une source applicable"
       ],
       "en": {
-        "public": "Quality, compliance, CSR",
-        "titre": "Your customers keep sending you their questionnaires",
-        "accroche": "Security, CSR, responsible purchasing. Each one asks for the same thing in a different way, and each one starts from a blank page.",
-        "mecanisme": "An agent that finds what you have already answered to an equivalent question, proposes the answer with its source, and sets aside those with no precedent.",
+        "public": "Sales, technical and compliance leaders",
+        "titre": "Your experts keep answering the same sales questions",
+        "accroche": "Answers exist in documentation and previous responses. Finding them, checking their scope and resolving exceptions still takes your experts’ time.",
+        "mecanisme": "The workflow prepares sourced answers, flags outdated versions and conflicts, then routes open questions to the right person. Commitments remain subject to human approval.",
         "mesure": [
-          "Time spent per questionnaire",
-          "Share of answers reused rather than rewritten"
+          "Preparation and review time per questionnaire",
+          "Corrections and share of answers with applicable evidence"
         ]
       }
     },
@@ -584,6 +584,7 @@
       "texte": "Vous arbitrez quels dossiers partent, et vous relisez des réponses que quelqu'un a réécrites depuis zéro alors qu'elles existaient déjà.",
       "cas": [
         "conseil-ingenierie",
+        "questionnaires",
         "crm",
         "devis"
       ],

@@ -9,6 +9,7 @@
     "preview": "astro preview",
     "check": "astro check",
     "test:support": "node scripts/test-support.mjs",
+    "test:questionnaire": "node scripts/test-questionnaire.mjs",
     "reference": "node scripts/reference.mjs",
     "verifier": "npm run build && node scripts/reference.mjs --verifier"
   },

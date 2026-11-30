@@ -31,3 +31,4 @@ reference-courante/
 # Local dependency symlink and generated support screenshots
 /node_modules
 /support-evidence/
+/questionnaire-evidence/

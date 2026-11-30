@@ -2,6 +2,7 @@
 import { niveau1, vueCas } from "../../lib/cas";
 import { langueDe, ui } from "../../lib/i18n";
 import SupportPreview from '../support/SupportPreview.astro';
+import QuestionnaireEntry from '../questionnaire/QuestionnaireEntry.astro';
 const langue = langueDe(Astro.url.pathname);
 const t = ui(langue).cas;
 ---
@@ -16,3 +17,4 @@ const t = ui(langue).cas;
     </a>
   ))}
 </div>
+<QuestionnaireEntry />

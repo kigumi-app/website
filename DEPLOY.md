@@ -3,6 +3,9 @@
 For the bilingual interactive support walkthrough, its content sources, routes,
 and checks, see [Support walkthrough maintenance](docs/support-showcase.md).
 
+The [sales questionnaire showcase](docs/sales-questionnaire-showcase.md) documents
+the presales walkthrough, its internal-pilot evidence and verification commands.
+
 The site is an Astro 5 static build. Hosting target: **Cloudflare Pages**,
 git-connected, auto-deploy on push to `main`. Writing a markdown file in
 `src/content/essays/` and pushing is the entire publish workflow.

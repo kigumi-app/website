@@ -12,6 +12,8 @@
     ["/lab/harness/", "/en/lab/harness/"],
     ["/lab/harness/fonctionnement/", "/en/lab/harness/how-it-works/"],
     ["/blog/", "/en/blog/"],
-    ["/service-client/lecture/", "/en/recurring-services/read/"]
+    ["/service-client/lecture/", "/en/recurring-services/read/"],
+    ["/questionnaires-commerciaux/", "/en/sales-questionnaires/"],
+    ["/questionnaires-commerciaux/lecture/", "/en/sales-questionnaires/read/"]
   ]
 }

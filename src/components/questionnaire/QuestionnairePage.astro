@@ -1,0 +1,59 @@
+---
+import StudioLayout from '../../layouts/StudioLayout.astro';
+import {langueDe,lien} from '../../lib/i18n';
+import {AGENDA} from '../../lib/contact';
+import {questionnaire as data,questionnaireSteps} from '../../data/questionnaire';
+import '../../styles/studio/questionnaire.css';
+const lang=langueDe(Astro.url.pathname);
+const {reading=false}=Astro.props;
+const t=lang==='fr'?{
+ eyebrow:'Exploration interactive · Avant-vente',cta:'Identifier un premier cas',choose:'Un même workflow, cinq situations',question:'La question du dossier',automatic:'Préparation automatique',human:'Décision humaine',hint:'Cliquez sur une étape pour voir les sources, les décisions et la suite.',close:'Fermer les détails',evidence:'Voir la source et le contexte',openSource:'Consulter la page source',reading:'Lire le parcours complet',json:'Données structurées',back:'Explorer le graphe',
+ measure:'Ce que nous mesurerions chez vous',measureIntro:'Les résultats de l’exercice interne ne donnent pas le gain de votre équipe. Il faut mesurer le travail actuel, puis inclure le temps de revue.',measures:[['Préparation','Temps actif pour retrouver les sources et préparer un dossier comparable.'],['Revue des experts','Minutes de revue et nombre de sollicitations par questionnaire.'],['Qualité','Réponses corrigées après revue, avec le motif et la gravité.'],['Couverture','Part des questions accompagnées de sources applicables ; les inconnues restent visibles.']],
+ pilot:'Ce qui a été testé en interne',pilotText:'Un questionnaire de cinq questions a été préparé à partir des pages publiées de Kigumi. Quatre réponses ont été approuvées pour réutilisation ; un engagement non établi a reçu une formulation de non-confirmation validée. Les tests couvrent aussi les sources périmées, les conflits, les reprises et les doublons.',pilotLimit:'Le pilote utilise une boîte de dépôt locale et des documents versionnés dans Git. La revue est enregistrée sur confirmation du fondateur. Il n’envoie aucun message, ne se connecte pas à votre CRM et ne mesure pas encore le temps humain économisé.',
+ meeting:'Partons d’un questionnaire qui mobilise vos experts.',meetingText:'En 45 minutes avec Julien, nous identifions les questions récurrentes, les sources disponibles et les validations à conserver. Vous repartez avec un premier périmètre et les mesures à relever.',book:'Choisir un créneau de 45 minutes',email:'Ou écrire à Julien',access:'Aucun document ni accès requis pour cet échange.',readTitle:'Le workflow avant-vente, en texte',decisions:'Décisions possibles',outcome:'Suite',reuse:'Réutilisation',
+ }:{
+ eyebrow:'Interactive walkthrough · Presales',cta:'Identify a first use case',choose:'One workflow, five situations',question:'The question in the request',automatic:'Automatic preparation',human:'Human decision',hint:'Click a step to see the sources, decisions and what follows.',close:'Close details',evidence:'See the source and context',openSource:'Read the source page',reading:'Read the complete walkthrough',json:'Structured data',back:'Explore the graph',
+ measure:'What we would measure in your team',measureIntro:'The internal exercise does not establish your team’s gains. We need to measure the current work and include review effort.',measures:[['Preparation','Active time to find sources and prepare a comparable response packet.'],['Expert review','Review minutes and expert interruptions per questionnaire.'],['Quality','Answers corrected during review, with reason and severity.'],['Coverage','Share of questions with applicable evidence; unknowns stay visible.']],
+ pilot:'What was tested internally',pilotText:'A five-question questionnaire was prepared from Kigumi’s published pages. Four answers were approved for reuse; one unconfirmed commitment received approved non-confirmation wording. Tests also cover stale sources, conflicts, recovery and duplicates.',pilotLimit:'The pilot uses a local intake folder and Git-versioned documents. Reviews are recorded following founder confirmation. It sends no messages, does not connect to your CRM and does not yet measure human time saved.',
+ meeting:'Start with a questionnaire that interrupts your experts.',meetingText:'In 45 minutes with Julien, we identify recurring questions, available sources and decisions to keep with people. You leave with an initial scope and the measurements to collect.',book:'Book a 45-minute conversation',email:'Or email Julien',access:'No documents or system access required for the conversation.',readTitle:'The presales workflow, in text',decisions:'Possible decisions',outcome:'What follows',reuse:'Reuse',
+ };
+const route=lien('/questionnaires-commerciaux/',lang);
+const readRoute=route+(lang==='fr'?'lecture/':'read/');
+---
+<StudioLayout titre={reading?t.readTitle:data.title[lang]} description={data.intro[lang]} actif="cas-usages">
+ <div class="questionnaire-experience">
+  <section class="q-hero wrap">
+   <div><p class="eyebrow">{t.eyebrow}</p><h1>{reading?t.readTitle:data.title[lang]}</h1><p class="lead">{data.intro[lang]}</p></div>
+   <div class="q-hero-action"><a class="btn" href="#conversation">{t.cta}</a><p>{data.disclosure[lang]}</p></div>
+  </section>
+  {reading?<section class="wrap q-reading">
+   <a href={route}>{t.back}</a>
+   <nav aria-label={t.choose}>{data.scenarios.map(s=><a href={`#${s.id}`}>{s.label[lang]}</a>)}</nav>
+   {data.scenarios.map(s=><article id={s.id}>
+    <h2>{s.label[lang]}</h2><p class="lead">{s.question[lang]}</p>
+    {data.steps.slice(0,4).map((step,i)=><div id={`${s.id}-${step.id}`}><h3>{step.title[lang]}</h3><p>{questionnaireSteps(s,lang)[i]}</p></div>)}
+    <h3>{t.evidence}</h3><p>{s.evidence[lang]}</p><a href={s.source[lang]}>{t.openSource}</a>
+    <h3>{t.decisions}</h3>{s.choices.map((c,i)=><div><h4>{c[lang]}</h4><p><strong>{t.outcome} : </strong>{s.results[i][lang]}</p><p><strong>{t.reuse} : </strong>{s.reuse[i][lang]}</p></div>)}
+   </article>)}
+  </section>:<section class="wrap q-explorer" id="explorer" aria-label={t.choose}>
+   <div class="q-scenario-header"><h2>{t.choose}</h2><p>{t.hint}</p></div>
+   <div class="q-scenarios" role="group" aria-label={t.choose}>{data.scenarios.map((s,i)=><button type="button" data-scenario={s.id} aria-pressed={i===0}>{s.label[lang]}</button>)}</div>
+   <div class="q-case"><div><span>{t.question}</span><p id="q-question">{data.scenarios[0].question[lang]}</p></div><p class="q-badge" id="q-badge">{data.scenarios[0].badge[lang]}</p></div>
+   <div class="q-workspace">
+    <div class="q-canvas"><div class="q-graph" aria-label={t.choose}>{data.steps.map((step,i)=><div class={`q-node q-node-${i}`}>
+     <button type="button" data-step={step.id} aria-expanded="false" aria-controls="q-panel"><span class="q-tool">{step.tool[lang]}</span><strong>{step.title[lang]}</strong><span>{step.caption[lang]}</span><span class={`q-kind ${step.kind}`}>{step.kind==='human'?'◇ ':''}{step.kind==='human'?t.human:t.automatic}</span></button>
+    </div>)}</div><p class="q-legend">{t.automatic} <span aria-hidden="true">·</span> ◇ {t.human}</p></div>
+    <aside id="q-panel" hidden aria-labelledby="q-step-title"><div class="q-panel-top"><span id="q-step-tool"></span><button type="button" id="q-close">{t.close}</button></div><div class="q-panel-content"><h2 id="q-step-title" tabindex="-1"></h2><p id="q-step-body"></p><div id="q-decisions"></div><p id="q-decision-status" role="status"></p><details id="q-evidence"><summary>{t.evidence}</summary><h3 id="q-evidence-title"></h3><p id="q-evidence-body"></p><a id="q-source" href={data.scenarios[0].source[lang]}>{t.openSource}</a></details></div></aside>
+   </div>
+   <div class="q-reading-links"><a href={readRoute}>{t.reading}</a><a href="/sales-questionnaire.json">{t.json}</a></div>
+   <noscript><p>{lang==='fr'?'Le parcours interactif nécessite JavaScript. La version texte présente chaque étape et chaque décision.':'The interactive view requires JavaScript. The text version includes every step and decision.'}</p></noscript>
+  </section>}
+  <section class="wrap q-proof">
+   <details><summary>{t.measure}</summary><p>{t.measureIntro}</p><div class="q-metrics">{t.measures.map(([title,text])=><div><h3>{title}</h3><p>{text}</p></div>)}</div></details>
+   <details><summary>{t.pilot}</summary><p>{t.pilotText}</p><p>{t.pilotLimit}</p></details>
+  </section>
+  <section class="wrap q-contact" id="conversation"><div><h2>{t.meeting}</h2><p>{t.meetingText}</p><p class="muted">{t.access}</p></div><div><a class="btn" href={AGENDA} target="_blank" rel="noopener">{t.book}</a><a href="mailto:julien@kigumi.app">{t.email}</a></div></section>
+ </div>
+ {!reading&&<script is:inline id="questionnaire-data" type="application/json" set:html={JSON.stringify({data,lang,route}).replace(/</g,'\\u003c')} />}
+ {!reading&&<script is:inline src="/questionnaire/app.js" defer></script>}
+</StudioLayout>
