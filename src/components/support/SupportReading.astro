@@ -1,0 +1,11 @@
+---
+import StudioLayout from '../../layouts/StudioLayout.astro';
+import '../../styles/studio/support.css';
+import pack from '../../data/support.json';
+import { langueDe } from '../../lib/i18n';
+import { readingContent } from '../../lib/support/reading';
+const lang = langueDe(Astro.url.pathname);
+---
+<StudioLayout titre={pack.ui.readingTitle[lang]} description={pack.ui.canvasIntro[lang]} actif="service-client">
+  <div class="support-experience"><div class="read-view wrap" set:html={readingContent(lang, true)} /></div>
+</StudioLayout>

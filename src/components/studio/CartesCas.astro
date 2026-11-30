@@ -1,6 +1,7 @@
 ---
 import { niveau1, vueCas } from "../../lib/cas";
 import { langueDe, ui } from "../../lib/i18n";
+import SupportPreview from '../support/SupportPreview.astro';
 const langue = langueDe(Astro.url.pathname);
 const t = ui(langue).cas;
 ---
@@ -10,7 +11,8 @@ const t = ui(langue).cas;
       <p class="who">{c.public}</p>
       <h3>{c.titre}</h3>
       <p>{c.accroche}</p>
-      <span class="go">{t.voir} &rarr;</span>
+      {c.id === 'service-client' && <SupportPreview />}
+      <span class="go">{c.id === 'service-client' ? (langue === 'fr' ? 'Explorer le workflow support' : 'Explore the support workflow') : `${t.voir} →`}</span>
     </a>
   ))}
 </div>

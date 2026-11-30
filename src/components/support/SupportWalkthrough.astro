@@ -1,0 +1,19 @@
+---
+import '../../styles/studio/support.css';
+import { langueDe } from '../../lib/i18n';
+import { readingContent } from '../../lib/support/reading';
+const lang = langueDe(Astro.url.pathname);
+---
+<div class="support-experience">
+  <a class="skip" id="skip" href="#workflow-map">{lang === 'fr' ? 'Aller au parcours' : 'Skip to walkthrough'}</a>
+  <div id="app" data-lang={lang}>
+    <div class="read-view wrap" set:html={readingContent(lang)} />
+  </div>
+  <dialog id="evidence-dialog" aria-labelledby="evidence-title">
+    <div id="evidence-content"></div>
+  </dialog>
+</div>
+<script is:inline src="/support/data.js" defer></script>
+<script is:inline src="/support/engine.js" defer></script>
+<script is:inline src="/support/analytics.js" defer></script>
+<script is:inline src="/support/app.js" defer></script>

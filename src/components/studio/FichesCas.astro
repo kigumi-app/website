@@ -2,7 +2,7 @@
 // Les fiches d'une page de rôle. Celles de niveau 1 renvoient vers leur page
 // détaillée ; celles de niveau 2 se lisent entièrement ici.
 import { parId, vueCas } from "../../lib/cas";
-import { langueDe, ui } from "../../lib/i18n";
+import { langueDe, lien, ui } from "../../lib/i18n";
 interface Props { ids: string[] }
 const { ids } = Astro.props;
 const langue = langueDe(Astro.url.pathname);
@@ -16,7 +16,11 @@ const fiches = ids.map((i) => vueCas(parId.get(i)!, langue));
       <h3>{c.titre}</h3>
       <p>{c.accroche}</p>
       <p>{c.mecanisme}</p>
-      {c.href && (
+      {['service-client','documentation'].includes(c.id) ? (
+        <p><a href={lien('/service-client/', langue) + (c.id === 'service-client' ? '?s=routine&p=0&detail=1&intent=repetition#explorer' : '?s=context&p=0&detail=1&intent=expertise#explorer')}>
+          {langue === 'fr' ? 'Explorer ce scénario interactif' : 'Explore this interactive scenario'}
+        </a></p>
+      ) : c.href && (
         <p><a href={c.href}>{t.fiche} &rarr;</a></p>
       )}
       <div class="mesure">

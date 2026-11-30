@@ -11,6 +11,7 @@
     ["/lab/", "/en/lab/"],
     ["/lab/harness/", "/en/lab/harness/"],
     ["/lab/harness/fonctionnement/", "/en/lab/harness/how-it-works/"],
-    ["/blog/", "/en/blog/"]
+    ["/blog/", "/en/blog/"],
+    ["/service-client/lecture/", "/en/recurring-services/read/"]
   ]
 }

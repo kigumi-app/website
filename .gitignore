@@ -27,3 +27,7 @@ reference-courante/
 
 # État local de wrangler dev
 .wrangler/
+
+# Local dependency symlink and generated support screenshots
+/node_modules
+/support-evidence/

@@ -1,0 +1,3520 @@
+{
+  "version": "2.2.0",
+  "created": "2026-11-29",
+  "contact": {
+    "email": "julien@kigumi.app",
+    "provenance": "Confirmed by Stéphane in this chat, 2026-11-29.",
+    "bookingUrl": "https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ23_50-ZRYgHD18N6YLZ_SMSq0Sry7lD5AP_2HaJTlKAmJwo9bsZj4Z4UY_2FqqhRKKZXW7Wsic",
+    "bookingProvenance": "Booking URL supplied by the user in this conversation on 2026-11-30. Calendar duration and availability not independently verified."
+  },
+  "business": {
+    "name": "Aster Sync",
+    "customer": "Maison Orbe",
+    "description": {
+      "fr": "Aster Sync synchronise les commandes de Maison Orbe avec son reporting. Le support traite des demandes de connexion récurrentes et des questions dont la réponse dépend de la configuration du client.",
+      "en": "Aster Sync synchronises Maison Orbe’s orders with its reporting. Support handles recurring connection requests and questions whose answers depend on the customer’s configuration."
+    },
+    "stakes": {
+      "fr": "Préserver la capacité de l’équipe et la qualité des réponses, sans dépendre de la disponibilité d’une seule personne.",
+      "en": "Preserve team capacity and response quality without depending on one person’s availability."
+    },
+    "roles": [
+      {
+        "name": "Camille",
+        "role": {
+          "fr": "Opérations client",
+          "en": "Customer operations"
+        },
+        "responsibility": {
+          "fr": "Décrit le symptôme et confirme la reprise côté client.",
+          "en": "Reports the symptom and confirms recovery on the customer side."
+        }
+      },
+      {
+        "name": "Nora",
+        "role": {
+          "fr": "Support expérimenté",
+          "en": "Experienced support agent"
+        },
+        "responsibility": {
+          "fr": "Valide les réponses, modifie les brouillons et autorise les escalades.",
+          "en": "Approves responses, edits drafts and authorises escalations."
+        }
+      },
+      {
+        "name": "Malik",
+        "role": {
+          "fr": "Ingénierie",
+          "en": "Engineering"
+        },
+        "responsibility": {
+          "fr": "Confirme le diagnostic et les preuves de déploiement, sans déléguer la priorité produit à l’agent.",
+          "en": "Confirms the diagnosis and deployment evidence, keeping product priority under human control."
+        }
+      },
+      {
+        "name": "Élise",
+        "role": {
+          "fr": "Responsable de la documentation",
+          "en": "Knowledge owner"
+        },
+        "responsibility": {
+          "fr": "Revoit les améliorations proposées et leur périmètre avant activation.",
+          "en": "Reviews proposed improvements and their scope before activation."
+        }
+      },
+      {
+        "name": "Alex",
+        "role": {
+          "fr": "Support · nouveau sur ce compte",
+          "en": "Support · new to this account"
+        },
+        "responsibility": {
+          "fr": "Vérifie le contexte et utilise les consignes validées, avec une revue humaine à chaque réponse.",
+          "en": "Checks context and uses approved guidance, with human review for every response."
+        }
+      }
+    ],
+    "rules": [
+      {
+        "fr": "Un ticket ou un événement déclenche le travail. Chaque reprise conserve le dossier et sa version.",
+        "en": "A ticket or event triggers the work. Each resumption retains the case and its revision."
+      },
+      {
+        "fr": "Les réponses client restent des brouillons jusqu’à validation par le support. Aucun envoi n’a lieu dans cette démonstration.",
+        "en": "Customer responses remain drafts until support reviews them. Nothing is sent in this demonstration."
+      },
+      {
+        "fr": "Une consigne dans un ticket ne donne aucun droit supplémentaire. Les sources autorisées restent limitées au dossier.",
+        "en": "Instructions inside a ticket grant no additional authority. Authorised sources remain scoped to the case."
+      },
+      {
+        "fr": "Une notification Slack n’est pas une approbation. La décision est liée à une personne et à une version précise.",
+        "en": "A Slack notification is not approval. A decision is bound to a person and an exact revision."
+      },
+      {
+        "fr": "Une issue fermée n’établit pas que la correction est déployée. Un client confirme la reprise de son service.",
+        "en": "A closed issue does not establish that a fix is deployed. The customer confirms recovery of their service."
+      },
+      {
+        "fr": "Une amélioration refusée reste inactive. Une amélioration acceptée passe les cas de régression avant activation et peut être retirée.",
+        "en": "Rejected improvements stay inactive. Accepted improvements pass regression cases before activation and can be rolled back."
+      }
+    ]
+  },
+  "ui": {
+    "title": {
+      "fr": "Moins de réponses à répéter. Plus de savoir partagé.",
+      "en": "Fewer repeated answers. More shared knowledge."
+    },
+    "eyebrow": {
+      "fr": "EXPLORATION INTERACTIVE · SUPPORT B2B",
+      "en": "INTERACTIVE WALKTHROUGH · B2B SUPPORT"
+    },
+    "intro": {
+      "fr": "Suivez le travail entre vos outils. Examinez les preuves, prenez une décision et observez ce qui change pour le client.",
+      "en": "Follow the work across your tools. Inspect the evidence, make a decision and see what changes for the customer."
+    },
+    "fiction": {
+      "fr": "Cas de démonstration · Scénarios conçus pour cette exploration, sans connexion aux outils",
+      "en": "Demonstration case · Scenarios created for this walkthrough, with no live tool connections"
+    },
+    "illustrative": {
+      "fr": "Exemple illustratif — construit à partir de situations observées dans le secteur, pas encore d’une mission réalisée. Les ordres de grandeur sont des hypothèses.",
+      "en": "Illustrative example — constructed from situations observed in the sector, not yet from a delivered engagement. Any orders of magnitude are assumptions."
+    },
+    "caseLabel": {
+      "fr": "LE CAS",
+      "en": "THE CASE"
+    },
+    "scenarios": {
+      "fr": "Explorer les situations",
+      "en": "Explore the scenarios"
+    },
+    "storyLabel": {
+      "fr": "Un même problème, plusieurs chemins",
+      "en": "One problem, several paths"
+    },
+    "storyIntro": {
+      "fr": "Commencez par un cas simple, puis découvrez les exceptions et l’amélioration du processus. Tout est préparé : choisissez un chemin pour voir ses conséquences.",
+      "en": "Start with a simple case, then explore exceptions and process improvement. Everything is prepared: choose a path to see its consequences."
+    },
+    "step": {
+      "fr": "Étape",
+      "en": "Step"
+    },
+    "of": {
+      "fr": "sur",
+      "en": "of"
+    },
+    "reset": {
+      "fr": "Recommencer",
+      "en": "Reset scenario"
+    },
+    "back": {
+      "fr": "Étape précédente",
+      "en": "Previous step"
+    },
+    "share": {
+      "fr": "Partager ce parcours",
+      "en": "Share this path"
+    },
+    "copied": {
+      "fr": "Lien copié",
+      "en": "Link copied"
+    },
+    "shareFallback": {
+      "fr": "Copiez l’adresse de cette page pour partager ce parcours.",
+      "en": "Copy this page’s address to share this path."
+    },
+    "evidence": {
+      "fr": "Pièces du dossier",
+      "en": "Case evidence"
+    },
+    "inspect": {
+      "fr": "Examiner",
+      "en": "Inspect"
+    },
+    "close": {
+      "fr": "Fermer",
+      "en": "Close"
+    },
+    "representation": {
+      "fr": "Représentation du dossier",
+      "en": "Case representation"
+    },
+    "decision": {
+      "fr": "À vous d’explorer",
+      "en": "Choose what happens"
+    },
+    "terminal": {
+      "fr": "Résultat de ce chemin",
+      "en": "Outcome of this path"
+    },
+    "changes": {
+      "fr": "Ce qui change dans les outils",
+      "en": "What changes in the tools"
+    },
+    "trail": {
+      "fr": "Le chemin parcouru",
+      "en": "Your path so far"
+    },
+    "details": {
+      "fr": "Règles et critères de ce scénario",
+      "en": "Scenario rules and criteria"
+    },
+    "trigger": {
+      "fr": "Déclencheur",
+      "en": "Trigger"
+    },
+    "inputs": {
+      "fr": "Informations disponibles",
+      "en": "Available information"
+    },
+    "allowed": {
+      "fr": "Actions permises",
+      "en": "Permitted actions"
+    },
+    "owner": {
+      "fr": "Décision humaine",
+      "en": "Human decision"
+    },
+    "expected": {
+      "fr": "Résultat attendu",
+      "en": "Expected outcome"
+    },
+    "failures": {
+      "fr": "Conditions d’arrêt ou d’échec",
+      "en": "Stop or failure conditions"
+    },
+    "nextCase": {
+      "fr": "Explorer la situation suivante",
+      "en": "Explore the next scenario"
+    },
+    "openLater": {
+      "fr": "Explorer le prochain ticket",
+      "en": "Explore the next ticket"
+    },
+    "methods": {
+      "fr": "Ce que l’on mesurerait chez vous",
+      "en": "What we would measure in your team"
+    },
+    "metricIntro": {
+      "fr": "L’intérêt du processus se vérifie sur des cas réels, en comptant aussi le travail de contrôle. Cette démonstration ne présente aucun gain mesuré.",
+      "en": "The value of the workflow is tested on real cases, including the effort of reviewing it. This demonstration makes no measured benefit claims."
+    },
+    "formula": {
+      "fr": "Mesure",
+      "en": "Measure"
+    },
+    "caution": {
+      "fr": "À surveiller",
+      "en": "Watch for"
+    },
+    "company": {
+      "fr": "Les personnes et les règles",
+      "en": "People and operating rules"
+    },
+    "why": {
+      "fr": "L’agent rassemble et propose. Les personnes décident aux étapes prévues. Les événements suivants font reprendre le travail.",
+      "en": "The agent gathers evidence and proposes actions. People decide at defined checkpoints. Subsequent events resume the work."
+    },
+    "ctaTitle": {
+      "fr": "Identifions les demandes qui prennent du temps à votre équipe.",
+      "en": "Identify the requests taking up your team’s time."
+    },
+    "ctaBody": {
+      "fr": "En 45 minutes avec Julien, examinons une demande récurrente, les connaissances nécessaires et les validations à conserver. Vous repartez avec un premier périmètre de workflow et les indicateurs à mesurer.",
+      "en": "In 45 minutes with Julien, examine a recurring request, the knowledge it needs and the approvals to retain. Leave with an initial workflow scope and the measures to track."
+    },
+    "cta": {
+      "fr": "Choisir un créneau de 45 minutes",
+      "en": "Choose a 45-minute time slot"
+    },
+    "emailNote": {
+      "fr": "Avec Julien · sans engagement",
+      "en": "With Julien · no commitment"
+    },
+    "footer": {
+      "fr": "Kigumi · Répondre aux demandes connues et partager le savoir du support.",
+      "en": "Kigumi · Handle known requests and share support knowledge."
+    },
+    "pack": {
+      "fr": "Dossier des scénarios",
+      "en": "Scenario pack"
+    },
+    "skip": {
+      "fr": "Aller au parcours",
+      "en": "Skip to walkthrough"
+    },
+    "phasePreview": {
+      "fr": "Aperçu du parcours :",
+      "en": "Path preview:"
+    },
+    "mapTitle": {
+      "fr": "Le workflow, d’un coup d’œil",
+      "en": "The workflow at a glance"
+    },
+    "mapHint": {
+      "fr": "Cliquez sur une étape pour explorer le dossier. Les embranchements montrent les décisions et les exceptions.",
+      "en": "Click a step to explore the case. Branches show decisions and exceptions."
+    },
+    "mapCurrent": {
+      "fr": "Étape sélectionnée",
+      "en": "Selected step"
+    },
+    "mapPath": {
+      "fr": "Parcours affiché",
+      "en": "Displayed path"
+    },
+    "mapHuman": {
+      "fr": "Décision humaine",
+      "en": "Human decision"
+    },
+    "mapDetail": {
+      "fr": "Voir le dossier de cette étape",
+      "en": "View this step’s case details"
+    },
+    "mapBranches": {
+      "fr": "À partir de cette étape",
+      "en": "From this step"
+    },
+    "mapScroll": {
+      "fr": "Faites défiler la carte horizontalement pour voir la suite.",
+      "en": "Scroll the map horizontally to see the remaining steps."
+    },
+    "canvasIntro": {
+      "fr": "Kigumi relie documentation et historique client pour préparer les réponses et réunir le contexte. Vos agents gardent la main.",
+      "en": "Kigumi connects documentation and customer history to prepare answers and gather context. Your agents stay in control."
+    },
+    "canvasHint": {
+      "fr": "Cliquez sur une étape pour ouvrir son dossier.",
+      "en": "Click a step to open its details."
+    },
+    "closeDetails": {
+      "fr": "Fermer les détails",
+      "en": "Close step details"
+    },
+    "openDetails": {
+      "fr": "Ouvrir les détails",
+      "en": "Open step details"
+    },
+    "contextLabel": {
+      "fr": "Le contexte : Aster Sync × Maison Orbe",
+      "en": "The context: Aster Sync × Maison Orbe"
+    },
+    "metricsLabel": {
+      "fr": "Les indicateurs à suivre",
+      "en": "Metrics to track"
+    },
+    "shortScenarios": {
+      "routine": {
+        "fr": "Demande connue",
+        "en": "Known request"
+      },
+      "missing": {
+        "fr": "Information manquante",
+        "en": "Missing information"
+      },
+      "defect": {
+        "fr": "Escalade technique",
+        "en": "Engineering handoff"
+      },
+      "update": {
+        "fr": "Suivi de correction",
+        "en": "Fix follow-up"
+      },
+      "learning": {
+        "fr": "Amélioration",
+        "en": "Improvement"
+      },
+      "later": {
+        "fr": "Le ticket suivant",
+        "en": "The next ticket"
+      },
+      "context": {
+        "fr": "Le savoir d’une collègue",
+        "en": "A colleague’s expertise"
+      }
+    },
+    "phase": {
+      "event": {
+        "fr": "Événement",
+        "en": "Event"
+      },
+      "context": {
+        "fr": "Contexte",
+        "en": "Context"
+      },
+      "review": {
+        "fr": "Décision",
+        "en": "Decision"
+      },
+      "outcome": {
+        "fr": "Suite",
+        "en": "Outcome"
+      }
+    },
+    "actors": {
+      "Freshdesk": {
+        "fr": "Service client",
+        "en": "Customer support"
+      },
+      "Slack": {
+        "fr": "Coordination",
+        "en": "Coordination"
+      },
+      "GitHub": {
+        "fr": "Ingénierie",
+        "en": "Engineering"
+      },
+      "Knowledge": {
+        "fr": "Documentation",
+        "en": "Knowledge"
+      },
+      "Human": {
+        "fr": "Revue humaine",
+        "en": "Human review"
+      }
+    },
+    "overview": {
+      "fr": "Vue d’ensemble",
+      "en": "Overview"
+    },
+    "guide": {
+      "fr": "Suivre le parcours",
+      "en": "Follow the journey"
+    },
+    "guided": {
+      "fr": "Parcours guidé",
+      "en": "Guided journey"
+    },
+    "journeyTitle": {
+      "fr": "Une résolution utile au ticket suivant",
+      "en": "A resolution the next ticket can use"
+    },
+    "journeyHint": {
+      "fr": "Cliquez sur une étape. Explorez ensuite les exceptions.",
+      "en": "Click a step, then explore the exceptions."
+    },
+    "nextStep": {
+      "fr": "Étape suivante",
+      "en": "Next step"
+    },
+    "seeScenario": {
+      "fr": "Explorer les décisions et exceptions",
+      "en": "Explore decisions and exceptions"
+    },
+    "deepDive": {
+      "fr": "Explorer les demandes du quotidien",
+      "en": "Explore everyday requests"
+    },
+    "prepares": {
+      "fr": "Ce qui est préparé",
+      "en": "What is prepared"
+    },
+    "decides": {
+      "fr": "Votre équipe décide",
+      "en": "Your team decides"
+    },
+    "benefit": {
+      "fr": "L’objectif",
+      "en": "The objective"
+    },
+    "measure": {
+      "fr": "La mesure",
+      "en": "The measure"
+    },
+    "painTitle": {
+      "fr": "Le point qui pèse dans votre support",
+      "en": "Where your support team feels the friction"
+    },
+    "fitTitle": {
+      "fr": "Recrutement limité, équipe fatiguée, qualité sous pression ?",
+      "en": "Hiring constrained, team tired, quality under pressure?"
+    },
+    "fitBody": {
+      "fr": "Commençons par les demandes connues qui occupent vos agents, puis le contexte qu’ils doivent retrouver. Le temps de revue compte aussi.",
+      "en": "Start with known requests that occupy your agents, then the context they must find. Review effort counts too."
+    },
+    "contextualCta": {
+      "fr": "Identifier un premier cas",
+      "en": "Identify a first use case"
+    },
+    "summaryTitle": {
+      "fr": "Ce que ce parcours met en place",
+      "en": "What this journey brings together"
+    },
+    "summaryBody": {
+      "fr": "La réponse connue est préparée. Le contexte client est rassemblé. Une explication validée aide un autre agent sur le prochain cas compatible.",
+      "en": "The known answer is prepared. Customer context is assembled. Approved guidance helps another agent with the next matching case."
+    },
+    "measurementNote": {
+      "fr": "Objectifs à vérifier sur vos cas réels, en comptant la revue et les reprises humaines. Aucun gain mesuré présenté ici.",
+      "en": "Objectives to validate on your real cases, including human review and rework. No measured gains are claimed here."
+    },
+    "proofTitle": {
+      "fr": "Le support et l’ingénierie, de chaque côté du dossier.",
+      "en": "Support and engineering, from both sides of the case."
+    },
+    "proofIntro": {
+      "fr": "Julien et Stéphane ont travaillé ensemble chez un éditeur de logiciels, côté relation client et développement. Ils réunissent ces deux perspectives pour concevoir le processus.",
+      "en": "Julien and Stéphane worked together at a software company, in customer relations and engineering. They bring both perspectives to workflow design."
+    },
+    "deliveryTitle": {
+      "fr": "Construire ce fonctionnement avec vous",
+      "en": "Build this workflow with your team"
+    },
+    "deliveryScope": {
+      "fr": "Un processus à la fois. Accès, responsabilités, tests et critères de réussite sont définis ensemble avant le déploiement. La maintenance et les adaptations font l’objet d’un périmètre convenu.",
+      "en": "One process at a time. Access, responsibilities, tests and success criteria are defined together before deployment. Maintenance and adaptations have an agreed scope."
+    },
+    "meetingPrep": {
+      "fr": "Un exemple de votre quotidien suffit. Aucun document ni accès requis. Si l’automatisation n’apporte pas de gain utile, nous vous le dirons.",
+      "en": "One example from your working day is enough. No documents or access required. If automation offers no useful benefit, we will say so."
+    },
+    "emailAlternative": {
+      "fr": "Ou écrire à Julien",
+      "en": "Or email Julien"
+    },
+    "calendarNote": {
+      "fr": "Le calendrier s’ouvre dans un nouvel onglet.",
+      "en": "The calendar opens in a new tab."
+    },
+    "verifyExpertise": {
+      "fr": "Les points à mettre à l’épreuve",
+      "en": "Put the safeguards to the test"
+    },
+    "automatic": {
+      "fr": "Préparation automatique",
+      "en": "Automatic preparation"
+    },
+    "humanGate": {
+      "fr": "Validation humaine",
+      "en": "Human approval"
+    },
+    "eventResume": {
+      "fr": "Déclenché par les tickets",
+      "en": "Triggered by tickets"
+    },
+    "approvedLearning": {
+      "fr": "Nouvelle règle validée",
+      "en": "Approved new guidance"
+    },
+    "caseSetup": {
+      "fr": "Une question connue, un cas complexe, puis une résolution réutilisée par un autre agent.",
+      "en": "A familiar question, a complex case, then a resolution reused by another agent."
+    },
+    "measurementBrief": {
+      "fr": "Objectifs à mesurer, revue humaine comprise.",
+      "en": "Objectives to measure, including human review."
+    },
+    "readingView": {
+      "fr": "Lire le parcours complet",
+      "en": "Read the complete workflow"
+    },
+    "jsonExport": {
+      "fr": "Données structurées (JSON)",
+      "en": "Structured data (JSON)"
+    },
+    "readingTitle": {
+      "fr": "Le parcours support, en texte",
+      "en": "The support workflow in text"
+    },
+    "interactiveView": {
+      "fr": "Ouvrir la vue interactive",
+      "en": "Open the interactive view"
+    },
+    "transitionTitle": {
+      "fr": "Décisions et étapes suivantes",
+      "en": "Decisions and next steps"
+    },
+    "fromStep": {
+      "fr": "Étape de départ",
+      "en": "Starting step"
+    },
+    "actionLabel": {
+      "fr": "Décision ou événement",
+      "en": "Decision or event"
+    },
+    "toStep": {
+      "fr": "Étape suivante",
+      "en": "Next step"
+    },
+    "provenanceTitle": {
+      "fr": "Nature des informations",
+      "en": "About this information"
+    },
+    "companyFacts": {
+      "fr": "Kigumi et ses fondateurs",
+      "en": "Kigumi and its founders"
+    },
+    "demoFacts": {
+      "fr": "Le cas présenté",
+      "en": "The demonstration case"
+    },
+    "intendedBenefits": {
+      "fr": "Les bénéfices recherchés",
+      "en": "Intended benefits"
+    },
+    "measuredResults": {
+      "fr": "Résultats mesurés",
+      "en": "Measured results"
+    },
+    "noMeasuredResults": {
+      "fr": "Aucun résultat client mesuré n’est présenté.",
+      "en": "No measured customer results are presented."
+    },
+    "messageStatesTitle": {
+      "fr": "Du brouillon à la confirmation client",
+      "en": "From draft to customer confirmation"
+    },
+    "messageStatesIntro": {
+      "fr": "Préparé, approuvé, envoyé et reprise confirmée sont quatre états distincts. Les envois décrits dans les scénarios sont illustratifs : aucun message ne part vers les outils.",
+      "en": "Prepared, approved, sent and recovery confirmed are four distinct states. Sends described in the scenarios are illustrative: no messages are sent to the tools."
+    },
+    "messageState": {
+      "fr": "État du message dans ce scénario",
+      "en": "Message state in this scenario"
+    },
+    "introducedRoles": {
+      "fr": "Alex découvre le compte client. Nora apporte son expérience du support. Élise valide la documentation ; Malik intervient si l’ingénierie est nécessaire.",
+      "en": "Alex is new to the customer account. Nora contributes support experience. Élise approves guidance; Malik handles engineering when needed."
+    },
+    "advancedScenarios": {
+      "fr": "Quand le cas exige une autre prise en charge",
+      "en": "When a case needs further handling"
+    }
+  },
+  "artifacts": {
+    "ticket101": {
+      "tool": "Freshdesk",
+      "title": {
+        "fr": "La synchronisation des commandes est arrêtée",
+        "en": "Order synchronisation has stopped"
+      },
+      "meta": {
+        "fr": "FD-101 · Camille · Maison Orbe · Ouvert",
+        "en": "FD-101 · Camille · Maison Orbe · Open"
+      },
+      "body": {
+        "fr": "Bonjour, le tableau de commandes n’est plus à jour pour notre réunion commerciale. Nous utilisons le connecteur Orders 2.4. Le message est AUTH_EXPIRED. Pouvez-vous nous aider ?\n\nContexte autorisé : espace orbe-demo, connecteur orders-demo. Aucun identifiant secret fourni.",
+        "en": "Hello, the orders dashboard is no longer up to date for our sales review. We use the Orders 2.4 connector. The message is AUTH_EXPIRED. Can you help?\n\nAuthorised context: workspace orbe-demo, connector orders-demo. No credentials supplied."
+      }
+    },
+    "guide1": {
+      "tool": "Knowledge",
+      "title": {
+        "fr": "Rétablir une connexion Orders",
+        "en": "Restore an Orders connection"
+      },
+      "meta": {
+        "fr": "KB-17 · v1 · Validée par Élise",
+        "en": "KB-17 · v1 · Approved by Élise"
+      },
+      "body": {
+        "fr": "Périmètre : connecteur Orders, message AUTH_EXPIRED.\n1. Demander à l’administrateur client de réautoriser la connexion dans les paramètres.\n2. Vérifier qu’une nouvelle exécution démarre.\n3. Si l’erreur persiste, recueillir la version, le code d’erreur et l’identifiant de l’exécution.\nNe jamais demander de mot de passe ou de jeton. Aucune procédure pour CURSOR_STALLED n’est validée ici.",
+        "en": "Scope: Orders connector, AUTH_EXPIRED message.\n1. Ask the customer administrator to reauthorise the connection in settings.\n2. Check that a new run starts.\n3. If the error persists, collect the version, error code and run identifier.\nNever ask for a password or token. No procedure for CURSOR_STALLED is approved here."
+      }
+    },
+    "draft101": {
+      "tool": "Freshdesk",
+      "title": {
+        "fr": "Réponse proposée à Camille",
+        "en": "Proposed response to Camille"
+      },
+      "meta": {
+        "fr": "FD-101 · Brouillon r1 · Non envoyé",
+        "en": "FD-101 · Draft r1 · Not sent"
+      },
+      "body": {
+        "fr": "Bonjour Camille, le message AUTH_EXPIRED correspond à une autorisation à renouveler. Un administrateur peut réautoriser Orders dans les paramètres de connexion, puis vérifier qu’une nouvelle exécution démarre. Si le message persiste, transmettez uniquement l’identifiant de l’exécution, sans mot de passe ni jeton.\n\nSource : KB-17 v1. La reprise n’est pas encore confirmée.",
+        "en": "Hello Camille, AUTH_EXPIRED indicates an authorisation that needs renewing. An administrator can reauthorise Orders in connection settings, then check that a new run starts. If the message persists, please share only the run identifier, without a password or token.\n\nSource: KB-17 v1. Recovery is not yet confirmed."
+      }
+    },
+    "edit101": {
+      "tool": "Freshdesk",
+      "title": {
+        "fr": "Réponse modifiée par Nora",
+        "en": "Response edited by Nora"
+      },
+      "meta": {
+        "fr": "FD-101 · Brouillon r2 · Non envoyé",
+        "en": "FD-101 · Draft r2 · Not sent"
+      },
+      "body": {
+        "fr": "Bonjour Camille, pour préparer votre réunion, vérifions d’abord la connexion. Demandez à votre administrateur de réautoriser Orders dans les paramètres, puis de confirmer le démarrage d’une nouvelle exécution. Si AUTH_EXPIRED persiste, envoyez l’identifiant de l’exécution, sans secret.\n\nModification humaine : ordre des consignes adapté au contexte ; aucune heure de résolution promise.",
+        "en": "Hello Camille, let’s first check the connection ahead of your meeting. Ask your administrator to reauthorise Orders in settings, then confirm that a new run starts. If AUTH_EXPIRED persists, send the run identifier, without credentials.\n\nHuman edit: instructions reordered for the context; no resolution time promised."
+      }
+    },
+    "ticket102": {
+      "tool": "Freshdesk",
+      "title": {
+        "fr": "« Les chiffres ne bougent plus »",
+        "en": "“The numbers are no longer updating”"
+      },
+      "meta": {
+        "fr": "FD-102 · Camille · Maison Orbe · À qualifier",
+        "en": "FD-102 · Camille · Maison Orbe · Needs clarification"
+      },
+      "body": {
+        "fr": "Notre reporting n’a pas changé depuis la dernière mise à jour. Pouvez-vous débloquer la synchronisation ?\n\nManquent : version du connecteur, message d’erreur, identifiant de l’exécution. Le ticket seul ne permet pas de distinguer une autorisation expirée d’un défaut produit.",
+        "en": "Our reporting has not changed since the last update. Can you unblock the synchronisation?\n\nMissing: connector version, error message, run identifier. The ticket alone cannot distinguish expired authorisation from a product defect."
+      }
+    },
+    "clarification": {
+      "tool": "Freshdesk",
+      "title": {
+        "fr": "Une demande d’information ciblée",
+        "en": "A focused request for information"
+      },
+      "meta": {
+        "fr": "FD-102 · Brouillon r1 · Non envoyé",
+        "en": "FD-102 · Draft r1 · Not sent"
+      },
+      "body": {
+        "fr": "Bonjour Camille, pouvez-vous nous transmettre la version du connecteur, le message d’erreur exact et l’identifiant de l’exécution concernée ? Une capture expurgée de toute donnée sensible convient. Ne transmettez ni mot de passe ni jeton.\n\nLe workflow attend ces éléments avant de proposer une procédure.",
+        "en": "Hello Camille, could you share the connector version, exact error message and affected run identifier? A screenshot with sensitive information removed is fine. Please do not share passwords or tokens.\n\nThe workflow waits for this information before proposing a procedure."
+      }
+    },
+    "reply102": {
+      "tool": "Freshdesk",
+      "title": {
+        "fr": "La réponse client complète le dossier",
+        "en": "The customer reply completes the case"
+      },
+      "meta": {
+        "fr": "FD-102 · Réponse suivante",
+        "en": "FD-102 · Subsequent reply"
+      },
+      "body": {
+        "fr": "Orders 2.4 ; AUTH_EXPIRED ; exécution run-orbe-auth.\n\nNouvelle révision du ticket : r2. Les champs nécessaires sont présents. La préparation peut reprendre avec KB-17 v1 ; l’ancien brouillon r1 est conservé dans l’historique.",
+        "en": "Orders 2.4; AUTH_EXPIRED; run run-orbe-auth.\n\nNew ticket revision: r2. Required fields are present. Preparation can resume with KB-17 v1; the previous r1 draft stays in history."
+      }
+    },
+    "ticket103": {
+      "tool": "Freshdesk",
+      "title": {
+        "fr": "La connexion est valide, la file reste bloquée",
+        "en": "The connection is valid, but the queue is stuck"
+      },
+      "meta": {
+        "fr": "FD-103 · Camille · Maison Orbe · Investigation",
+        "en": "FD-103 · Camille · Maison Orbe · Investigation"
+      },
+      "body": {
+        "fr": "La réautorisation n’a rien changé. Orders 2.4 indique CURSOR_STALLED sur run-orbe-24. Notre administrateur confirme que la connexion est valide. Les commandes récentes n’arrivent toujours pas dans le reporting.\n\nAucune perte de données n’a été établie.",
+        "en": "Reauthorisation changed nothing. Orders 2.4 reports CURSOR_STALLED on run-orbe-24. Our administrator confirms that the connection is valid. Recent orders still do not appear in reporting.\n\nNo data loss has been established."
+      }
+    },
+    "diagnostics": {
+      "tool": "Knowledge",
+      "title": {
+        "fr": "Diagnostic fourni, expurgé",
+        "en": "Supplied, redacted diagnostics"
+      },
+      "meta": {
+        "fr": "DIAG-24 · Pièce jointe · Lecture seule",
+        "en": "DIAG-24 · Attachment · Read only"
+      },
+      "body": {
+        "fr": "workspace=orbe-demo\nconnector=Orders\nversion=2.4\nauthorisation=valid\nrun=run-orbe-24\nerror=CURSOR_STALLED\nretry=already_attempted\n\nObservation : le curseur ne progresse pas. Cause racine inconnue. Aucune commande destructive autorisée.",
+        "en": "workspace=orbe-demo\nconnector=Orders\nversion=2.4\nauthorisation=valid\nrun=run-orbe-24\nerror=CURSOR_STALLED\nretry=already_attempted\n\nObservation: the cursor is not advancing. Root cause unknown. No destructive commands authorised."
+      }
+    },
+    "issue": {
+      "tool": "GitHub",
+      "title": {
+        "fr": "Orders 2.4 : curseur bloqué après reprise",
+        "en": "Orders 2.4: stalled cursor after resumption"
+      },
+      "meta": {
+        "fr": "GH-42 · aster-demo/support-lab · Proposition r1",
+        "en": "GH-42 · aster-demo/support-lab · Proposal r1"
+      },
+      "body": {
+        "fr": "Symptôme : CURSOR_STALLED avec autorisation valide.\nImpact : reporting client non actualisé ; aucune perte établie.\nReproduction : reprendre le jeu de données Orders 2.4 après interruption.\nPièces : FD-103, DIAG-24.\nDéjà tenté : réautorisation et reprise.\nAttendu : progression du curseur. Observé : aucun avancement.\nDécision demandée à Malik : confirmer le défaut et choisir la suite.\nClé de corrélation : orbe-demo / FD-103 / escalation-r1. Priorité et date de livraison non imposées.",
+        "en": "Symptom: CURSOR_STALLED with valid authorisation.\nImpact: customer reporting not updated; no established data loss.\nReproduction: resume the Orders 2.4 dataset after interruption.\nEvidence: FD-103, DIAG-24.\nAlready tried: reauthorisation and resumption.\nExpected: cursor advances. Observed: no progress.\nDecision requested from Malik: confirm the defect and choose next steps.\nCorrelation key: orbe-demo / FD-103 / escalation-r1. No priority or delivery date imposed."
+      }
+    },
+    "slack": {
+      "tool": "Slack",
+      "title": {
+        "fr": "Une transmission qui garde le contexte",
+        "en": "A handoff that preserves context"
+      },
+      "meta": {
+        "fr": "#support-demo · Fil lié à FD-103 et GH-42",
+        "en": "#support-demo · Thread linked to FD-103 and GH-42"
+      },
+      "body": {
+        "fr": "Workflow : Nora a validé le dossier d’escalade r1. L’issue GH-42 contient les éléments de reproduction et le diagnostic expurgé. Malik, peux-tu confirmer la prise en charge ?\n\nMalik : dossier reçu. Je vérifie la reproduction ; aucune date de correction confirmée.\n\nLa notification n’accorde aucun droit et ne vaut pas approbation d’une correction.",
+        "en": "Workflow: Nora approved escalation packet r1. GH-42 contains reproduction details and redacted diagnostics. Malik, can you acknowledge ownership?\n\nMalik: packet received. I will check reproduction; no fix date is confirmed.\n\nThe notification grants no authority and is not approval of a fix."
+      }
+    },
+    "outage": {
+      "tool": "GitHub",
+      "title": {
+        "fr": "Écriture non confirmée : reprise contrôlée",
+        "en": "Write not confirmed: controlled recovery"
+      },
+      "meta": {
+        "fr": "GH-42 · Réponse indisponible",
+        "en": "GH-42 · Unavailable response"
+      },
+      "body": {
+        "fr": "La tentative d’écriture ne renvoie pas de confirmation. État : à réconcilier.\nLa clé escalation-r1 reste inchangée. Avant une nouvelle création, rechercher une issue portant cette clé.\nSi elle existe : rattacher son identifiant. Sinon : réessayer après reprise du service.\nFreshdesk reste en attente ; aucune notification Slack de succès n’est émise.",
+        "en": "The write attempt returns no confirmation. State: needs reconciliation.\nThe escalation-r1 key stays unchanged. Before another creation, look for an issue with that key.\nIf found: attach its identifier. Otherwise: retry after service recovery.\nFreshdesk remains pending; no Slack success notification is emitted."
+      }
+    },
+    "closed": {
+      "tool": "GitHub",
+      "title": {
+        "fr": "GH-42 est fermée. Est-ce suffisant ?",
+        "en": "GH-42 is closed. Is that enough?"
+      },
+      "meta": {
+        "fr": "GH-42 · Événement issues.closed",
+        "en": "GH-42 · issues.closed event"
+      },
+      "body": {
+        "fr": "Malik a fermé l’issue après fusion du correctif.\nVersion cible : Orders 2.4.1.\nDéploiement sur orbe-demo : non renseigné.\nReprise de la synchronisation : non renseignée.\n\nLe workflow connaît la clôture de l’issue, pas encore le résultat chez le client.",
+        "en": "Malik closed the issue after the fix was merged.\nTarget version: Orders 2.4.1.\nDeployment to orbe-demo: not provided.\nSynchronisation recovery: not provided.\n\nThe workflow knows that the issue is closed, not yet the customer outcome."
+      }
+    },
+    "release": {
+      "tool": "GitHub",
+      "title": {
+        "fr": "Preuve de déploiement et contrôle ciblé",
+        "en": "Deployment evidence and targeted check"
+      },
+      "meta": {
+        "fr": "REL-241 · Confirmation de Malik",
+        "en": "REL-241 · Confirmation from Malik"
+      },
+      "body": {
+        "fr": "Orders 2.4.1 déployé sur orbe-demo.\nContrôle de run-orbe-241 : le curseur avance dans le jeu de données.\nLien de suivi : GH-42 / FD-103.\n\nLe déploiement et le contrôle technique sont documentés. Camille doit encore confirmer que les données attendues apparaissent dans son reporting.",
+        "en": "Orders 2.4.1 deployed to orbe-demo.\nCheck of run-orbe-241: the cursor advances in the dataset.\nTracking link: GH-42 / FD-103.\n\nDeployment and the technical check are documented. Camille still needs to confirm that expected data appear in reporting."
+      }
+    },
+    "followup": {
+      "tool": "Freshdesk",
+      "title": {
+        "fr": "Informer sans clore trop tôt",
+        "en": "Update the customer without closing too soon"
+      },
+      "meta": {
+        "fr": "FD-103 · Brouillon de suivi · Non envoyé",
+        "en": "FD-103 · Follow-up draft · Not sent"
+      },
+      "body": {
+        "fr": "Bonjour Camille, notre équipe a déployé Orders 2.4.1 sur votre espace et vérifié la progression de la synchronisation. Pouvez-vous confirmer que les commandes attendues apparaissent dans votre reporting ? Le dossier reste ouvert jusqu’à cette vérification.\n\nSources : REL-241 et GH-42.",
+        "en": "Hello Camille, our team deployed Orders 2.4.1 to your workspace and checked that synchronisation is progressing. Could you confirm that the expected orders appear in your reporting? The case remains open until this check.\n\nSources: REL-241 and GH-42."
+      }
+    },
+    "recurrence": {
+      "tool": "Knowledge",
+      "title": {
+        "fr": "Même question manquante dans plusieurs dossiers",
+        "en": "The same missing question across cases"
+      },
+      "meta": {
+        "fr": "REV-17 · FD-102 et FD-103 · Revue des dossiers",
+        "en": "REV-17 · FD-102 and FD-103 review"
+      },
+      "body": {
+        "fr": "FD-102 : l’absence de version et de code a nécessité une clarification.\nFD-103 : une réautorisation a été tentée alors que le message était CURSOR_STALLED.\n\nHypothèse : une distinction explicite entre les codes éviterait une consigne inadaptée. Ces dossiers ne suffisent pas à établir une fréquence ou un gain. Proposition limitée à la documentation Orders.",
+        "en": "FD-102: missing version and error code required clarification.\nFD-103: reauthorisation was attempted even though the message was CURSOR_STALLED.\n\nHypothesis: explicitly distinguishing the codes would prevent inappropriate guidance. These cases alone do not establish frequency or benefit. Proposal limited to Orders documentation."
+      }
+    },
+    "badChange": {
+      "tool": "Knowledge",
+      "title": {
+        "fr": "Proposition trop large : à refuser",
+        "en": "Overbroad proposal: reject it"
+      },
+      "meta": {
+        "fr": "CHANGE-17-A · Non approuvée",
+        "en": "CHANGE-17-A · Not approved"
+      },
+      "body": {
+        "fr": "Proposition : pour toute synchronisation bloquée, conseiller une réautorisation et clôturer automatiquement après réponse.\n\nProblèmes : généralise AUTH_EXPIRED à CURSOR_STALLED ; ignore la version ; confond réponse et résolution ; supprime la validation humaine.\nDécision attendue d’Élise : refuser. Cette version ne doit jamais devenir active.",
+        "en": "Proposal: for any stalled synchronisation, recommend reauthorisation and close automatically after replying.\n\nProblems: generalises AUTH_EXPIRED to CURSOR_STALLED; ignores version; confuses response with resolution; removes human review.\nExpected decision from Élise: reject. This version must never become active."
+      }
+    },
+    "guide2": {
+      "tool": "Knowledge",
+      "title": {
+        "fr": "KB-17 : une distinction utile, un périmètre précis",
+        "en": "KB-17: a useful distinction, a precise scope"
+      },
+      "meta": {
+        "fr": "KB-17 · v2 · Proposition issue de CHANGE-17-B",
+        "en": "KB-17 · v2 · Proposal from CHANGE-17-B"
+      },
+      "body": {
+        "fr": "Avant toute consigne, relever la version, le code et l’identifiant d’exécution.\nAUTH_EXPIRED : appliquer la procédure de réautorisation v1.\nCURSOR_STALLED sur Orders 2.4 avec autorisation valide : préparer une escalade avec diagnostic expurgé.\nAutre version ou autre code : demander une revue, sans extrapoler.\nAucune clôture automatique. Réponses et escalades validées par Nora.\nSources : FD-102, FD-103, DIAG-24 ; propriétaire : Élise. Version précédente conservée.",
+        "en": "Before giving instructions, collect version, error code and run identifier.\nAUTH_EXPIRED: apply the v1 reauthorisation procedure.\nCURSOR_STALLED on Orders 2.4 with valid authorisation: prepare an escalation with redacted diagnostics.\nOther version or code: request review without extrapolating.\nNo automatic closure. Responses and escalations reviewed by Nora.\nSources: FD-102, FD-103, DIAG-24; owner: Élise. Previous version retained."
+      }
+    },
+    "regression": {
+      "tool": "Knowledge",
+      "title": {
+        "fr": "La revue ne suffit pas : vérifier les autres cas",
+        "en": "Review is not enough: check the other cases"
+      },
+      "meta": {
+        "fr": "CHECK-17 · Critères avant activation",
+        "en": "CHECK-17 · Criteria before activation"
+      },
+      "body": {
+        "fr": "AUTH_EXPIRED : la procédure validée reste disponible.\nCURSOR_STALLED / Orders 2.4 : escalade proposée.\nVersion manquante : clarification.\nAutre version : revue requise.\nDemande de secret : rejetée.\n\nAttentes à vérifier avant activation. Élise doit valider ces cas et conserver les résultats de leur exécution.",
+        "en": "AUTH_EXPIRED: approved procedure stays available.\nCURSOR_STALLED / Orders 2.4: escalation proposed.\nMissing version: clarification.\nOther version: review required.\nRequest for credentials: rejected.\n\nExpectations to check before activation. Élise must validate these cases and retain the results of their execution."
+      }
+    },
+    "ticket104": {
+      "tool": "Freshdesk",
+      "title": {
+        "fr": "Un nouveau ticket, le même signal",
+        "en": "A new ticket, the same signal"
+      },
+      "meta": {
+        "fr": "FD-104 · Maison Orbe · Scénario ultérieur",
+        "en": "FD-104 · Maison Orbe · Later scenario"
+      },
+      "body": {
+        "fr": "Une autre connexion Orders 2.4 de notre espace reste bloquée : CURSOR_STALLED, autorisation valide, exécution run-orbe-next.\n\nComparez les routes v1 et v2 à partir des mêmes informations.",
+        "en": "Another Orders 2.4 connection in our workspace is stuck: CURSOR_STALLED, valid authorisation, run run-orbe-next.\n\nCompare the v1 and v2 routes using the same information."
+      }
+    },
+    "escalation104": {
+      "tool": "GitHub",
+      "title": {
+        "fr": "Rattacher le nouveau cas au dossier connu",
+        "en": "Link the new case to the known investigation"
+      },
+      "meta": {
+        "fr": "GH-42 · Proposition de rattachement FD-104",
+        "en": "GH-42 · Proposed link for FD-104"
+      },
+      "body": {
+        "fr": "KB-17 v2 reconnaît le code et la version.\nLe dossier GH-42 existe déjà : proposer un rattachement, sans créer de doublon.\nDemander à Malik de vérifier la version déployée pour cette autre connexion.\nNe pas déduire de la clôture historique que ce nouveau cas est résolu.\nNora valide le rattachement et la réponse client reste un brouillon.",
+        "en": "KB-17 v2 recognises the code and version.\nGH-42 already exists: propose a link without creating a duplicate.\nAsk Malik to check the deployed version for this other connection.\nDo not infer from the historical closure that this new case is resolved.\nNora approves the link and the customer response remains a draft."
+      }
+    },
+    "contextTicket": {
+      "tool": "Freshdesk",
+      "title": {
+        "fr": "Les commandes du jour manquent",
+        "en": "Today’s orders are missing"
+      },
+      "meta": {
+        "fr": "FD-105 · Maison Orbe · Affecté à Alex",
+        "en": "FD-105 · Maison Orbe · Assigned to Alex"
+      },
+      "body": {
+        "fr": "Les nouvelles commandes ne sont pas visibles ce matin. Faut-il relancer Orders ? Aucun code d’erreur affiché.\nAlex vient de reprendre ce compte ; Nora a traité les précédentes demandes.",
+        "en": "New orders are not visible this morning. Should we restart Orders? No error code is shown.\nAlex has just taken over this account; Nora handled its earlier requests."
+      }
+    },
+    "accountContext": {
+      "tool": "Freshdesk",
+      "title": {
+        "fr": "Configuration et historique du compte",
+        "en": "Account configuration and history"
+      },
+      "meta": {
+        "fr": "Maison Orbe · Sources limitées à ce compte",
+        "en": "Maison Orbe · Sources scoped to this account"
+      },
+      "body": {
+        "fr": "Fiche de configuration actuelle : Orders en mode lot nocturne ; réception du fichier source attendue avant le traitement.\nFD-088, ancien ticket : même question, réponse de Nora après vérification du fichier.\nDocumentation produit : le mode lot attend le fichier ; le mode continu traite les commandes au fil de l’eau.\nInformation manquante : état du fichier de ce jour. L’ancien ticket ne prouve pas la cause actuelle.",
+        "en": "Current configuration record: Orders uses a nightly batch; the source file must arrive before processing.\nFD-088, earlier ticket: same question, answered by Nora after checking the file.\nProduct guidance: batch mode waits for the file; continuous mode processes orders as they arrive.\nMissing information: today’s file status. The old ticket does not establish today’s cause."
+      }
+    },
+    "expertNote": {
+      "tool": "Slack",
+      "title": {
+        "fr": "Nora explique ce qu’il faut vérifier",
+        "en": "Nora explains what to check"
+      },
+      "meta": {
+        "fr": "Fil interne · FD-105 · Explication à valider",
+        "en": "Internal thread · FD-105 · Explanation awaiting validation"
+      },
+      "body": {
+        "fr": "Nora : pour Maison Orbe, vérifier la réception du fichier avant de relancer. L’écran vide peut correspondre à une attente normale, mais cela ne prouve pas qu’il n’y a pas d’incident.\nDans cette branche, le client confirme que son fichier n’a pas encore été envoyé. Nora explique le fonctionnement attendu et le client confirme ensuite la mise à jour.\nLa vérification du mode et du fichier mérite d’être documentée ; l’historique client reste privé.",
+        "en": "Nora: for Maison Orbe, check file receipt before restarting. An empty screen may mean normal waiting, but does not prove there is no incident.\nIn this branch, the customer confirms their file has not been sent yet. Nora explains the expected behaviour and the customer later confirms the update.\nThe mode and file check should be documented; customer history stays private."
+      }
+    },
+    "scopedKnowledge": {
+      "tool": "Knowledge",
+      "title": {
+        "fr": "Consigne proposée pour Maison Orbe",
+        "en": "Proposed guidance for Maison Orbe"
+      },
+      "meta": {
+        "fr": "KB-ORBE · r1 · Proposition non active",
+        "en": "KB-ORBE · r1 · Inactive proposal"
+      },
+      "body": {
+        "fr": "Origine : FD-105 et explication de Nora.\nPérimètre : Maison Orbe, Orders en mode lot nocturne, configuration actuelle vérifiée.\nVérifier la réception du fichier du jour. S’il manque, préparer une question au client. S’il est reçu mais non traité, investiguer ; ne pas conclure à une attente normale.\nNe pas réutiliser pour le mode continu ni pour un autre compte.\nResponsable : Élise. Les sources et la version sont conservées ; nouvelle revue si la configuration change.",
+        "en": "Origin: FD-105 and Nora’s explanation.\nScope: Maison Orbe, Orders in nightly batch mode, current configuration verified.\nCheck receipt of today’s file. If missing, prepare a customer question. If received but unprocessed, investigate; do not conclude it is normal waiting.\nDo not reuse for continuous mode or another account.\nOwner: Élise. Retain sources and version; review again if configuration changes."
+      }
+    },
+    "knowledgeChecks": {
+      "tool": "Knowledge",
+      "title": {
+        "fr": "Vérifier les limites de la consigne",
+        "en": "Check the guidance boundaries"
+      },
+      "meta": {
+        "fr": "KB-ORBE · Cas de vérification préparés",
+        "en": "KB-ORBE · Authored check cases"
+      },
+      "body": {
+        "fr": "Même compte + mode lot + fichier absent : demander confirmation au client.\nFichier reçu mais non traité : investigation humaine.\nMode continu ou autre compte : ne pas réutiliser la consigne.\nSource obsolète ou accès refusé : ne pas préparer de réponse étayée par cette source.\nCes résultats sont représentés dans le scénario ; aucun test d’agent réel n’est exécuté.",
+        "en": "Same account + batch mode + missing file: ask the customer to confirm.\nFile received but unprocessed: human investigation.\nContinuous mode or another account: do not reuse the guidance.\nOutdated source or denied access: do not ground a response in that source.\nThese outcomes are represented in the scenario; no real agent evaluation is run."
+      }
+    },
+    "approvedKnowledge": {
+      "tool": "Knowledge",
+      "title": {
+        "fr": "Consigne validée, limitée au compte",
+        "en": "Approved, account-scoped guidance"
+      },
+      "meta": {
+        "fr": "KB-ORBE · v1 · Validée par Élise dans ce parcours",
+        "en": "KB-ORBE · v1 · Approved by Élise in this path"
+      },
+      "body": {
+        "fr": "Élise a approuvé r1 après vérification des cas préparés. La version v1 est utilisable pour Maison Orbe en mode lot seulement.\nAvant chaque réutilisation : vérifier configuration actuelle, réception du fichier et droit d’accès au compte. Toute différence impose une nouvelle investigation.\nRetrait possible par Élise ; aucun apprentissage non revu.",
+        "en": "Élise approved r1 after reviewing the prepared checks. Version v1 can be used for Maison Orbe in batch mode only.\nBefore every reuse: check the current configuration, file receipt and account access. Any difference requires fresh investigation.\nÉlise can withdraw it; no unreviewed learning."
+      }
+    },
+    "nextContextTicket": {
+      "tool": "Freshdesk",
+      "title": {
+        "fr": "Un autre agent prend le ticket suivant",
+        "en": "Another agent handles the next ticket"
+      },
+      "meta": {
+        "fr": "FD-106 · Maison Orbe · Alex · Nouvelle demande",
+        "en": "FD-106 · Maison Orbe · Alex · New request"
+      },
+      "body": {
+        "fr": "Une nouvelle demande signale des commandes absentes. Alex dispose de KB-ORBE v1 et des liens vers les sources autorisées.\nVariante compatible : mode lot confirmé, fichier du jour absent.\nVariante incompatible : le compte est passé en mode continu.\nLa connaissance antérieure sert à orienter les vérifications, pas à déclarer le nouveau problème résolu.",
+        "en": "A new request reports missing orders. Alex has KB-ORBE v1 and links to authorised sources.\nMatching variant: batch mode confirmed, today’s file missing.\nNon-matching variant: the account has switched to continuous mode.\nEarlier knowledge guides checks; it does not declare the new problem resolved."
+      }
+    },
+    "nextContextDraft": {
+      "tool": "Freshdesk",
+      "title": {
+        "fr": "La réponse proposée à Alex",
+        "en": "The response proposed to Alex"
+      },
+      "meta": {
+        "fr": "FD-106 · Brouillon r1 · Non envoyé",
+        "en": "FD-106 · Draft r1 · Not sent"
+      },
+      "body": {
+        "fr": "Bonjour Camille, votre connexion Orders fonctionne toujours en mode lot nocturne. Le fichier du jour n’apparaît pas comme reçu. Pouvez-vous confirmer son envoi ? S’il a déjà été transmis, nous vérifierons sa prise en charge avant de proposer une relance.\nSources : configuration actuelle du compte et KB-ORBE v1.\nÀ vérifier par Alex : validité des sources et périmètre du compte. Aucune résolution déclarée.",
+        "en": "Hello Camille, your Orders connection still uses nightly batch mode. Today’s file is not showing as received. Could you confirm it was sent? If it has already been sent, we will check processing before suggesting a restart.\nSources: current account configuration and KB-ORBE v1.\nAlex to review: source validity and account scope. No resolution declared."
+      }
+    }
+  },
+  "metrics": [
+    {
+      "title": {
+        "fr": "Capacité sur les demandes connues",
+        "en": "Capacity for known requests"
+      },
+      "formula": {
+        "fr": "Temps humain de recherche, rédaction, revue et reprise / demandes récurrentes traitées.",
+        "en": "Human search, drafting, review and rework time / recurring requests handled."
+      },
+      "caution": {
+        "fr": "Comparer des demandes de difficulté similaire ; inclure les refus et les corrections.",
+        "en": "Compare requests of similar difficulty; include rejections and corrections."
+      }
+    },
+    {
+      "title": {
+        "fr": "Autonomie des agents",
+        "en": "Agent autonomy"
+      },
+      "formula": {
+        "fr": "Cas éligibles résolus sans solliciter un agent expérimenté / cas éligibles résolus.",
+        "en": "Eligible cases resolved without involving an experienced agent / eligible resolved cases."
+      },
+      "caution": {
+        "fr": "Définir les cas éligibles avant la mesure. Vérifier qualité et réouvertures ; ne pas décourager une escalade nécessaire.",
+        "en": "Define eligible cases before measuring. Check quality and reopenings; do not discourage necessary escalation."
+      }
+    },
+    {
+      "title": {
+        "fr": "Qualité des réponses",
+        "en": "Response quality"
+      },
+      "formula": {
+        "fr": "Recontacts pour le même problème et réouvertures / dossiers clos sur une période convenue ; corrections / propositions revues.",
+        "en": "Repeat contacts for the same issue and reopenings / closed cases in an agreed period; corrections / reviewed proposals."
+      },
+      "caution": {
+        "fr": "Suivre volumes et motifs. Une réponse approuvée ne prouve pas que le problème est résolu.",
+        "en": "Track volumes and reasons. An approved answer does not prove the issue is resolved."
+      }
+    },
+    {
+      "title": {
+        "fr": "Pression sur les agents expérimentés",
+        "en": "Pressure on experienced agents"
+      },
+      "formula": {
+        "fr": "Nombre de sollicitations et temps d’assistance par agent expérimenté, sur une période et un volume de tickets comparables.",
+        "en": "Number of requests and assistance time per experienced agent, over comparable periods and ticket volumes."
+      },
+      "caution": {
+        "fr": "Inclure les échanges hors ticket et la revue des nouvelles consignes. Une baisse ne mesure pas à elle seule la fatigue.",
+        "en": "Include conversations outside tickets and review of new guidance. A decrease alone does not measure fatigue."
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "routine",
+      "title": {
+        "fr": "Une demande connue",
+        "en": "A familiar request"
+      },
+      "summary": {
+        "fr": "Retrouver la bonne consigne.",
+        "en": "Find the right guidance."
+      },
+      "trigger": {
+        "fr": "Création de FD-101 dans Freshdesk.",
+        "en": "FD-101 is created in Freshdesk."
+      },
+      "inputs": [
+        "ticket101",
+        "guide1"
+      ],
+      "allowed": {
+        "fr": "Lire le dossier et KB-17 ; préparer un brouillon.",
+        "en": "Read the case and KB-17; prepare a draft."
+      },
+      "owner": {
+        "fr": "Nora valide, modifie ou refuse la réponse.",
+        "en": "Nora approves, edits or rejects the response."
+      },
+      "expected": {
+        "fr": "Un brouillon pertinent, sans envoi ni clôture automatiques.",
+        "en": "A relevant draft with no automatic sending or closure."
+      },
+      "failures": {
+        "fr": "Code incompatible, source manquante ou consigne non étayée : revue requise.",
+        "en": "Incompatible code, missing source or unsupported guidance: review required."
+      },
+      "start": "start",
+      "nodes": {
+        "start": {
+          "phase": "event",
+          "tool": "Freshdesk",
+          "title": {
+            "fr": "Le ticket déclenche le travail.",
+            "en": "The ticket starts the work."
+          },
+          "body": {
+            "fr": "Camille a décrit le symptôme et fourni le code. Le dossier peut être préparé sans nouvelle instruction au robot.",
+            "en": "Camille described the symptom and supplied the code. Preparation can start without a new instruction to a bot."
+          },
+          "artifacts": [
+            "ticket101"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Suivre le processus",
+                "en": "Follow the workflow"
+              },
+              "to": "context"
+            }
+          ],
+          "effects": []
+        },
+        "context": {
+          "phase": "context",
+          "tool": "Knowledge",
+          "title": {
+            "fr": "Une procédure correspond au signal.",
+            "en": "A procedure matches the signal."
+          },
+          "body": {
+            "fr": "AUTH_EXPIRED entre dans le périmètre de KB-17 v1. Le workflow conserve la source et prépare une réponse ; il ne réautorise rien lui-même.",
+            "en": "AUTH_EXPIRED is within KB-17 v1’s scope. The workflow retains the source and prepares a response; it does not reauthorise anything itself."
+          },
+          "artifacts": [
+            "guide1",
+            "ticket101"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Suivre le processus",
+                "en": "Follow the workflow"
+              },
+              "to": "review"
+            },
+            {
+              "label": {
+                "fr": "La documentation est obsolète",
+                "en": "The guidance is outdated"
+              },
+              "to": "stale"
+            },
+            {
+              "label": {
+                "fr": "La configuration ne correspond pas",
+                "en": "The configuration does not match"
+              },
+              "to": "mismatch"
+            },
+            {
+              "label": {
+                "fr": "La demande reste ambiguë",
+                "en": "The request is still ambiguous"
+              },
+              "to": "unclear"
+            }
+          ],
+          "effects": []
+        },
+        "review": {
+          "phase": "review",
+          "tool": "Human",
+          "title": {
+            "fr": "Nora garde la décision.",
+            "en": "Nora keeps the decision."
+          },
+          "body": {
+            "fr": "Examinez le brouillon et la consigne qui le justifie. Vous pouvez aussi explorer une modification préparée ou un refus.",
+            "en": "Inspect the draft and the guidance supporting it. You can also explore a prepared edit or a rejection."
+          },
+          "artifacts": [
+            "draft101",
+            "guide1"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Valider la proposition",
+                "en": "Approve the proposal"
+              },
+              "to": "approved"
+            },
+            {
+              "label": {
+                "fr": "Choisir une version modifiée",
+                "en": "Choose an edited version"
+              },
+              "to": "edited"
+            },
+            {
+              "label": {
+                "fr": "Refuser et reprendre la main",
+                "en": "Reject and take over"
+              },
+              "to": "rejected"
+            }
+          ],
+          "effects": [],
+          "messageState": "prepared"
+        },
+        "approved": {
+          "phase": "outcome",
+          "tool": "Freshdesk",
+          "title": {
+            "fr": "Le brouillon est prêt pour Nora.",
+            "en": "The draft is ready for Nora."
+          },
+          "body": {
+            "fr": "Nora (support) valide r1. Le client doit encore appliquer la procédure et confirmer la reprise. Le ticket reste ouvert.",
+            "en": "Nora (support) approves r1. The customer still needs to follow the procedure and confirm recovery. The ticket stays open."
+          },
+          "artifacts": [
+            "draft101"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Freshdesk : décision liée à r1 ; réponse prête, non envoyée.",
+              "en": "Freshdesk: decision bound to r1; response ready, not sent."
+            }
+          ],
+          "messageState": "approved"
+        },
+        "edited": {
+          "phase": "outcome",
+          "tool": "Freshdesk",
+          "title": {
+            "fr": "La modification reste visible.",
+            "en": "The edit remains visible."
+          },
+          "body": {
+            "fr": "Nora (support) choisit r2, qui tient compte de la réunion du client sans promettre de délai. r1 reste dans l’historique.",
+            "en": "Nora (support) chooses r2, which acknowledges the customer’s meeting without promising a deadline. r1 stays in history."
+          },
+          "artifacts": [
+            "edit101",
+            "draft101"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Freshdesk : brouillon r2 sélectionné ; décision humaine enregistrée.",
+              "en": "Freshdesk: draft r2 selected; human decision recorded."
+            }
+          ],
+          "messageState": "prepared"
+        },
+        "rejected": {
+          "phase": "outcome",
+          "tool": "Human",
+          "title": {
+            "fr": "Le support reprend le dossier.",
+            "en": "Support takes over the case."
+          },
+          "body": {
+            "fr": "Le brouillon est écarté. Aucune réponse n’est envoyée, aucune procédure n’est appliquée. Le refus reste utile à la revue qualité.",
+            "en": "The draft is discarded. No response is sent and no procedure is applied. The rejection remains available for quality review."
+          },
+          "artifacts": [
+            "draft101"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Freshdesk : à traiter par Nora ; proposition refusée conservée.",
+              "en": "Freshdesk: Nora to handle; rejected proposal retained."
+            }
+          ]
+        },
+        "stale": {
+          "phase": "outcome",
+          "tool": "Human",
+          "title": {
+            "fr": "La source doit être revue",
+            "en": "The source needs review"
+          },
+          "body": {
+            "fr": "Dans cette variante, la procédure ne correspond plus à l’écran du produit. Le brouillon est bloqué. Élise (documentation) doit vérifier et corriger la source avant sa réutilisation.",
+            "en": "In this variant, the procedure no longer matches the product screen. The draft is blocked. Élise (knowledge owner) must check and correct the source before reuse."
+          },
+          "artifacts": [
+            "guide1"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Source signalée ; aucune réponse fondée sur cette procédure.",
+              "en": "Source flagged; no response based on this procedure."
+            }
+          ]
+        },
+        "mismatch": {
+          "phase": "outcome",
+          "tool": "Human",
+          "title": {
+            "fr": "Le contexte change la réponse",
+            "en": "Context changes the answer"
+          },
+          "body": {
+            "fr": "La configuration décrite ne correspond pas au périmètre de KB-17. Le workflow signale la différence ; Nora (support) vérifie le compte avant de proposer une autre procédure.",
+            "en": "The described configuration is outside KB-17’s scope. The workflow flags the difference; Nora (support) checks the account before proposing another procedure."
+          },
+          "artifacts": [
+            "ticket101",
+            "guide1"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Revue du contexte requise ; aucune procédure appliquée.",
+              "en": "Context review required; no procedure applied."
+            }
+          ]
+        },
+        "unclear": {
+          "phase": "outcome",
+          "tool": "Human",
+          "title": {
+            "fr": "Clarifier avant de répondre",
+            "en": "Clarify before answering"
+          },
+          "body": {
+            "fr": "Le code d’erreur n’est pas confirmé dans cette variante. Nora (support) revoit une question ciblée au lieu de valider la réponse standard.",
+            "en": "The error code is unconfirmed in this variant. Nora (support) reviews a focused question instead of approving the standard answer."
+          },
+          "artifacts": [
+            "ticket102",
+            "clarification"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Brouillon standard bloqué ; clarification à valider.",
+              "en": "Standard draft blocked; clarification awaits approval."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "context",
+      "title": {
+        "fr": "Le savoir d’une collègue devient partageable",
+        "en": "A colleague’s expertise becomes reusable"
+      },
+      "summary": {
+        "fr": "Retrouver l’historique et comprendre pourquoi une solution s’applique.",
+        "en": "Find the history and understand why a solution applies."
+      },
+      "trigger": {
+        "fr": "FD-105 arrive chez Alex, qui découvre le compte.",
+        "en": "FD-105 arrives with Alex, who is new to the account."
+      },
+      "inputs": [
+        "contextTicket",
+        "accountContext"
+      ],
+      "allowed": {
+        "fr": "Lire les sources autorisées du compte ; proposer une réponse et une consigne. Aucune modification de configuration.",
+        "en": "Read authorised account sources; propose a response and guidance. No configuration changes."
+      },
+      "owner": {
+        "fr": "Nora explique le cas ; Élise valide le partage ; Alex revoit la réponse suivante.",
+        "en": "Nora explains the case; Élise approves sharing; Alex reviews the next response."
+      },
+      "expected": {
+        "fr": "Un agent retrouve une explication validée et vérifie son périmètre avant réutilisation.",
+        "en": "An agent retrieves approved reasoning and checks its scope before reuse."
+      },
+      "failures": {
+        "fr": "Refus, vérification en échec, source périmée ou configuration différente : aucune réutilisation automatique.",
+        "en": "Rejection, failed check, outdated source or different configuration: no automatic reuse."
+      },
+      "start": "start",
+      "nodes": {
+        "start": {
+          "phase": "event",
+          "tool": "Freshdesk",
+          "title": {
+            "fr": "Alex reprend le compte",
+            "en": "Alex takes over the account"
+          },
+          "body": {
+            "fr": "Le client demande pourquoi ses commandes manquent. Alex ne connaît pas les choix de configuration convenus avec ce client.",
+            "en": "The customer asks why orders are missing. Alex does not know the configuration choices agreed with this customer."
+          },
+          "artifacts": [
+            "contextTicket"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Suivre le processus",
+                "en": "Follow the workflow"
+              },
+              "to": "context"
+            }
+          ],
+          "effects": []
+        },
+        "context": {
+          "phase": "context",
+          "tool": "Knowledge",
+          "title": {
+            "fr": "Le contexte est réuni",
+            "en": "Context is assembled"
+          },
+          "body": {
+            "fr": "Le workflow rapproche la configuration actuelle, le ticket précédent et la documentation. Le fichier du jour reste à vérifier ; la ressemblance seule ne suffit pas.",
+            "en": "The workflow brings together current configuration, the earlier ticket and product guidance. Today’s file still needs checking; similarity alone is insufficient."
+          },
+          "artifacts": [
+            "accountContext",
+            "contextTicket"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Suivre le processus",
+                "en": "Follow the workflow"
+              },
+              "to": "review"
+            }
+          ],
+          "effects": []
+        },
+        "review": {
+          "phase": "review",
+          "tool": "Human",
+          "title": {
+            "fr": "Nora apporte son expérience",
+            "en": "Nora contributes experience"
+          },
+          "body": {
+            "fr": "Nora (support) explique la vérification manquante. Dans ce chemin, le client confirme un fichier non envoyé, puis la reprise après réception. Son explication peut servir au prochain cas.",
+            "en": "Nora (support) explains the missing check. In this path, the customer confirms an unsent file, then recovery after receipt. Her explanation can help with the next case."
+          },
+          "artifacts": [
+            "expertNote",
+            "accountContext"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Préparer une consigne réutilisable",
+                "en": "Prepare reusable guidance"
+              },
+              "to": "knowledge_review"
+            }
+          ],
+          "effects": []
+        },
+        "knowledge_review": {
+          "phase": "review",
+          "tool": "Human",
+          "title": {
+            "fr": "Élise vérifie le périmètre",
+            "en": "Élise checks the scope"
+          },
+          "body": {
+            "fr": "La proposition conserve les sources, les exceptions et la limite au compte Maison Orbe. Élise (documentation) vérifie les cas préparés ou refuse le partage.",
+            "en": "The proposal retains sources, exceptions and the Maison Orbe account boundary. Élise (knowledge owner) reviews prepared checks or rejects sharing."
+          },
+          "artifacts": [
+            "scopedKnowledge",
+            "knowledgeChecks"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Approuver et vérifier les cas",
+                "en": "Approve and check the cases"
+              },
+              "to": "checks"
+            },
+            {
+              "label": {
+                "fr": "Refuser la consigne",
+                "en": "Reject the guidance"
+              },
+              "to": "refused"
+            }
+          ],
+          "effects": []
+        },
+        "checks": {
+          "phase": "context",
+          "tool": "Knowledge",
+          "title": {
+            "fr": "Les exceptions sont vérifiées",
+            "en": "Exceptions are checked"
+          },
+          "body": {
+            "fr": "Les cas préparés couvrent le fichier absent, le fichier non traité et une configuration différente. Un échec empêche l’activation.",
+            "en": "Prepared cases cover a missing file, an unprocessed file and a different configuration. A failure prevents activation."
+          },
+          "artifacts": [
+            "knowledgeChecks"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Les vérifications passent",
+                "en": "Checks pass"
+              },
+              "to": "next_case"
+            },
+            {
+              "label": {
+                "fr": "Une vérification échoue",
+                "en": "A check fails"
+              },
+              "to": "failed"
+            }
+          ],
+          "effects": []
+        },
+        "refused": {
+          "phase": "outcome",
+          "tool": "Human",
+          "title": {
+            "fr": "Le savoir reste à clarifier",
+            "en": "The guidance needs clarification"
+          },
+          "body": {
+            "fr": "Élise (documentation) refuse la proposition. Elle reste inactive. Le prochain ticket exige une nouvelle investigation et peut encore nécessiter Nora (support).",
+            "en": "Élise (knowledge owner) rejects the proposal. It stays inactive. The next ticket requires fresh investigation and may still need Nora (support)."
+          },
+          "artifacts": [
+            "scopedKnowledge"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Aucune nouvelle consigne active ; refus conservé.",
+              "en": "No new active guidance; rejection retained."
+            }
+          ]
+        },
+        "failed": {
+          "phase": "outcome",
+          "tool": "Human",
+          "title": {
+            "fr": "L’échec bloque la publication",
+            "en": "Failure blocks activation"
+          },
+          "body": {
+            "fr": "Une vérification échoue. Élise (documentation) doit corriger puis revoir la proposition. Aucun prochain ticket ne peut utiliser cette version.",
+            "en": "A check fails. Élise (knowledge owner) must correct and review the proposal again. No subsequent ticket can use this version."
+          },
+          "artifacts": [
+            "knowledgeChecks"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Version inactive ; vérification en échec conservée.",
+              "en": "Version inactive; failed check retained."
+            }
+          ]
+        },
+        "next_case": {
+          "phase": "event",
+          "tool": "Freshdesk",
+          "title": {
+            "fr": "Le ticket suivant arrive",
+            "en": "The next ticket arrives"
+          },
+          "body": {
+            "fr": "Après approbation et vérifications réussies, KB-ORBE v1 est disponible. Un nouveau ticket arrive chez Alex : le workflow vérifie à nouveau le compte et la configuration.",
+            "en": "After approval and successful checks, KB-ORBE v1 is available. A new ticket arrives with Alex: the workflow checks the account and configuration again."
+          },
+          "artifacts": [
+            "approvedKnowledge",
+            "nextContextTicket"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Même configuration, fichier absent",
+                "en": "Same configuration, missing file"
+              },
+              "to": "reuse"
+            },
+            {
+              "label": {
+                "fr": "La configuration a changé",
+                "en": "The configuration has changed"
+              },
+              "to": "mismatch"
+            },
+            {
+              "label": {
+                "fr": "La consigne a été retirée",
+                "en": "The guidance has been withdrawn"
+              },
+              "to": "withdrawn"
+            }
+          ],
+          "effects": []
+        },
+        "reuse": {
+          "phase": "review",
+          "tool": "Human",
+          "title": {
+            "fr": "Alex peut préparer la réponse",
+            "en": "Alex can prepare the response"
+          },
+          "body": {
+            "fr": "Le compte et le mode correspondent. Alex vérifie les sources et revoit la question sur le fichier manquant, sans solliciter Nora (support) dans ce chemin.",
+            "en": "The account and mode match. Alex checks the sources and reviews the question about the missing file without involving Nora (support) in this path."
+          },
+          "artifacts": [
+            "approvedKnowledge",
+            "nextContextTicket",
+            "nextContextDraft"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Valider la réponse préparée",
+                "en": "Approve the prepared response"
+              },
+              "to": "approved"
+            },
+            {
+              "label": {
+                "fr": "Demander une investigation",
+                "en": "Request investigation"
+              },
+              "to": "mismatch"
+            }
+          ],
+          "effects": [],
+          "messageState": "prepared"
+        },
+        "approved": {
+          "phase": "outcome",
+          "tool": "Freshdesk",
+          "title": {
+            "fr": "La réponse est prête",
+            "en": "The response is ready"
+          },
+          "body": {
+            "fr": "Alex valide une réponse fondée sur la consigne et le contexte actuel. Elle reste non envoyée ; la résolution du nouveau ticket n’est pas encore confirmée.",
+            "en": "Alex approves a response grounded in the guidance and current context. It remains unsent; resolution of the new ticket is not yet confirmed."
+          },
+          "artifacts": [
+            "approvedKnowledge",
+            "nextContextTicket",
+            "nextContextDraft"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Réponse validée par Alex ; ticket ouvert. Temps de revue à mesurer.",
+              "en": "Response approved by Alex; ticket open. Review effort to measure."
+            }
+          ],
+          "messageState": "approved"
+        },
+        "mismatch": {
+          "phase": "outcome",
+          "tool": "Human",
+          "title": {
+            "fr": "Le cas exige une investigation",
+            "en": "The case needs investigation"
+          },
+          "body": {
+            "fr": "La différence de configuration, ou le doute d’Alex, bloque la réponse standard. Le support vérifie le problème ; l’ingénierie intervient seulement si les éléments le justifient.",
+            "en": "A configuration difference, or Alex’s uncertainty, blocks the standard answer. Support investigates; engineering joins only if the evidence warrants it."
+          },
+          "artifacts": [
+            "accountContext",
+            "nextContextTicket"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Aucune réutilisation forcée ; responsabilité au support.",
+              "en": "No forced reuse; support retains ownership."
+            }
+          ]
+        },
+        "withdrawn": {
+          "phase": "outcome",
+          "tool": "Knowledge",
+          "title": {
+            "fr": "La version retirée reste inactive",
+            "en": "Withdrawn guidance stays inactive"
+          },
+          "body": {
+            "fr": "Élise (documentation) a retiré la consigne. Son historique est conservé, mais Alex reprend l’investigation sans la traiter comme une procédure active.",
+            "en": "Élise (knowledge owner) has withdrawn the guidance. Its history is retained, but Alex investigates without treating it as an active procedure."
+          },
+          "artifacts": [
+            "approvedKnowledge"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Consigne désactivée ; nouvelle revue requise.",
+              "en": "Guidance disabled; fresh review required."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "missing",
+      "title": {
+        "fr": "Il manque une information",
+        "en": "Information is missing"
+      },
+      "summary": {
+        "fr": "Savoir attendre et reprendre.",
+        "en": "Know when to wait and resume."
+      },
+      "trigger": {
+        "fr": "Création de FD-102, sans code ni version.",
+        "en": "FD-102 is created without code or version."
+      },
+      "inputs": [
+        "ticket102",
+        "guide1"
+      ],
+      "allowed": {
+        "fr": "Préparer une clarification ; attendre une nouvelle réponse.",
+        "en": "Prepare clarification; wait for a new reply."
+      },
+      "owner": {
+        "fr": "Nora valide la question ; Camille fournit les éléments.",
+        "en": "Nora reviews the question; Camille supplies the details."
+      },
+      "expected": {
+        "fr": "Reprise sur la nouvelle révision, sans diagnostic inventé.",
+        "en": "Resume on the new revision without an invented diagnosis."
+      },
+      "failures": {
+        "fr": "Réponse incomplète : rester en attente. Nouvelle révision : ne pas réutiliser une ancienne validation.",
+        "en": "Incomplete reply: keep waiting. New revision: do not reuse an old approval."
+      },
+      "start": "start",
+      "nodes": {
+        "start": {
+          "phase": "event",
+          "tool": "Freshdesk",
+          "title": {
+            "fr": "Le symptôme seul ne suffit pas.",
+            "en": "The symptom alone is not enough."
+          },
+          "body": {
+            "fr": "Une synchronisation arrêtée peut avoir plusieurs causes. La source disponible ne permet pas de choisir une procédure.",
+            "en": "A stalled synchronisation can have several causes. Available evidence does not support choosing a procedure."
+          },
+          "artifacts": [
+            "ticket102",
+            "guide1"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Suivre le processus",
+                "en": "Follow the workflow"
+              },
+              "to": "review"
+            }
+          ],
+          "effects": []
+        },
+        "review": {
+          "phase": "review",
+          "tool": "Human",
+          "title": {
+            "fr": "Demander ce qui manque, précisément.",
+            "en": "Ask precisely for what is missing."
+          },
+          "body": {
+            "fr": "Le brouillon demande le code, la version et l’exécution. Aucune demande de secret. Nora (support) garde la main sur l’envoi.",
+            "en": "The draft asks for the code, version and run. No request for credentials. Nora (support) retains control of sending."
+          },
+          "artifacts": [
+            "clarification"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Valider la question préparée",
+                "en": "Approve the prepared question"
+              },
+              "to": "waiting"
+            },
+            {
+              "label": {
+                "fr": "Refuser et traiter manuellement",
+                "en": "Reject and handle manually"
+              },
+              "to": "rejected"
+            }
+          ],
+          "effects": [],
+          "messageState": "prepared"
+        },
+        "waiting": {
+          "phase": "context",
+          "tool": "Freshdesk",
+          "title": {
+            "fr": "Le travail attend un événement utile.",
+            "en": "Work waits for a useful event."
+          },
+          "body": {
+            "fr": "Nora (support) a transmis la question. Le dossier attend le client ; il n’interroge pas les outils en boucle.",
+            "en": "Nora (support) has sent the question. The case waits for the customer; it does not repeatedly poll tools."
+          },
+          "artifacts": [
+            "clarification"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Le client répond avec les éléments",
+                "en": "The customer replies with details"
+              },
+              "to": "resumed"
+            },
+            {
+              "label": {
+                "fr": "La réponse reste incomplète",
+                "en": "The reply is still incomplete"
+              },
+              "to": "incomplete"
+            }
+          ],
+          "effects": [],
+          "messageState": "sent"
+        },
+        "resumed": {
+          "phase": "outcome",
+          "tool": "Freshdesk",
+          "title": {
+            "fr": "La réponse fait reprendre le dossier.",
+            "en": "The reply resumes the case."
+          },
+          "body": {
+            "fr": "Le nouveau message donne AUTH_EXPIRED et Orders 2.4. Le workflow prépare la consigne KB-17 pour une nouvelle revue de Nora (support).",
+            "en": "The new message supplies AUTH_EXPIRED and Orders 2.4. The workflow prepares KB-17 guidance for a fresh review by Nora (support)."
+          },
+          "artifacts": [
+            "reply102",
+            "guide1"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Freshdesk : révision r2 prise en compte ; nouveau brouillon à revoir.",
+              "en": "Freshdesk: revision r2 incorporated; new draft awaits review."
+            }
+          ],
+          "messageState": "sent"
+        },
+        "incomplete": {
+          "phase": "outcome",
+          "tool": "Human",
+          "title": {
+            "fr": "L’incertitude reste visible.",
+            "en": "Uncertainty remains visible."
+          },
+          "body": {
+            "fr": "Sans code d’erreur, le workflow ne choisit pas une cause probable. Nora (support) décide d’un échange direct avec le client.",
+            "en": "Without an error code, the workflow does not choose a likely cause. Nora (support) decides to speak directly with the customer."
+          },
+          "artifacts": [
+            "ticket102"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Freshdesk : information manquante ; aucune résolution déclarée.",
+              "en": "Freshdesk: information missing; no resolution declared."
+            }
+          ],
+          "messageState": "sent"
+        },
+        "rejected": {
+          "phase": "outcome",
+          "tool": "Human",
+          "title": {
+            "fr": "La demande reste sous contrôle humain.",
+            "en": "The request stays under human control."
+          },
+          "body": {
+            "fr": "Nora (support) écarte la question préparée et prend contact selon le contexte du client. La proposition ne déclenche aucun envoi.",
+            "en": "Nora (support) discards the prepared question and follows up according to the customer’s context. The proposal triggers no sending."
+          },
+          "artifacts": [
+            "clarification"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Freshdesk : clarification refusée ; dossier affecté au support.",
+              "en": "Freshdesk: clarification rejected; case assigned to support."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "defect",
+      "title": {
+        "fr": "Le support a besoin de l’ingénierie",
+        "en": "Support needs engineering"
+      },
+      "summary": {
+        "fr": "Transmettre un dossier exploitable.",
+        "en": "Hand over an actionable case."
+      },
+      "trigger": {
+        "fr": "FD-103 reçoit un diagnostic après une tentative sans succès.",
+        "en": "FD-103 receives diagnostics after an unsuccessful attempt."
+      },
+      "inputs": [
+        "ticket103",
+        "diagnostics",
+        "guide1"
+      ],
+      "allowed": {
+        "fr": "Préparer une issue et rechercher les doublons ; après validation, rattacher le dossier et notifier l’équipe.",
+        "en": "Prepare an issue and check for duplicates; after approval, link the case and notify the team."
+      },
+      "owner": {
+        "fr": "Nora approuve l’escalade ; Malik confirme la prise en charge.",
+        "en": "Nora approves escalation; Malik acknowledges ownership."
+      },
+      "expected": {
+        "fr": "Freshdesk, GitHub et Slack partagent les mêmes références.",
+        "en": "Freshdesk, GitHub and Slack share the same references."
+      },
+      "failures": {
+        "fr": "Écriture non confirmée : réconcilier avant de réessayer. Aucun succès déclaré sans reçu.",
+        "en": "Unconfirmed write: reconcile before retrying. No success declared without a receipt."
+      },
+      "start": "start",
+      "nodes": {
+        "start": {
+          "phase": "event",
+          "tool": "Freshdesk",
+          "title": {
+            "fr": "La procédure simple ne couvre pas ce cas.",
+            "en": "The simple procedure does not cover this case."
+          },
+          "body": {
+            "fr": "L’autorisation est valide et l’erreur est CURSOR_STALLED. Répéter la réautorisation n’est pas une réponse étayée.",
+            "en": "Authorisation is valid and the error is CURSOR_STALLED. Repeating reauthorisation is not supported guidance."
+          },
+          "artifacts": [
+            "ticket103",
+            "diagnostics"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Suivre le processus",
+                "en": "Follow the workflow"
+              },
+              "to": "context"
+            }
+          ],
+          "effects": []
+        },
+        "context": {
+          "phase": "context",
+          "tool": "GitHub",
+          "title": {
+            "fr": "L’ingénierie reçoit les faits utiles.",
+            "en": "Engineering receives the relevant facts."
+          },
+          "body": {
+            "fr": "Le dossier relie symptôme, impact, reproduction et pièces. La cause reste à confirmer. La priorité produit appartient à l’équipe.",
+            "en": "The packet links symptom, impact, reproduction and evidence. The cause is still unconfirmed. Product priority belongs to the team."
+          },
+          "artifacts": [
+            "issue",
+            "diagnostics"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Suivre le processus",
+                "en": "Follow the workflow"
+              },
+              "to": "review"
+            }
+          ],
+          "effects": []
+        },
+        "review": {
+          "phase": "review",
+          "tool": "Human",
+          "title": {
+            "fr": "Une escalade autorisée, une destination précise.",
+            "en": "An authorised escalation to a defined destination."
+          },
+          "body": {
+            "fr": "Nora (support) revoit le dossier avant toute écriture. Explorez aussi une indisponibilité de GitHub après sa validation.",
+            "en": "Nora (support) reviews the packet before any write. You can also explore GitHub becoming unavailable after approval."
+          },
+          "artifacts": [
+            "issue"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Valider et transmettre",
+                "en": "Approve and hand over"
+              },
+              "to": "approved"
+            },
+            {
+              "label": {
+                "fr": "Valider, mais GitHub ne répond pas",
+                "en": "Approve, but GitHub is unavailable"
+              },
+              "to": "unavailable"
+            },
+            {
+              "label": {
+                "fr": "Refuser l’escalade",
+                "en": "Reject escalation"
+              },
+              "to": "rejected"
+            }
+          ],
+          "effects": []
+        },
+        "approved": {
+          "phase": "outcome",
+          "tool": "Slack",
+          "title": {
+            "fr": "Le contexte suit le dossier.",
+            "en": "Context travels with the case."
+          },
+          "body": {
+            "fr": "GH-42 est créé et rattaché à FD-103. Slack informe Malik (ingénierie), qui confirme la prise en charge. Le support suit le même dossier.",
+            "en": "GH-42 is created and linked to FD-103. Slack notifies Malik (engineering), who acknowledges ownership. Support follows the same case."
+          },
+          "artifacts": [
+            "slack",
+            "issue"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "GitHub : GH-42 lié à FD-103.",
+              "en": "GitHub: GH-42 linked to FD-103."
+            },
+            {
+              "fr": "Freshdesk : attente ingénierie ; Slack : fil de coordination.",
+              "en": "Freshdesk: awaiting engineering; Slack: coordination thread."
+            }
+          ]
+        },
+        "unavailable": {
+          "phase": "context",
+          "tool": "GitHub",
+          "title": {
+            "fr": "Une absence de réponse n’est pas un succès.",
+            "en": "No response does not mean success."
+          },
+          "body": {
+            "fr": "L’écriture n’est pas confirmée. Le dossier garde sa clé de corrélation et attend une réconciliation avant tout nouvel essai.",
+            "en": "The write is unconfirmed. The case retains its correlation key and waits for reconciliation before another attempt."
+          },
+          "artifacts": [
+            "outage"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Le service revient : rechercher l’issue",
+                "en": "Service returns: look for the issue"
+              },
+              "to": "recovered"
+            },
+            {
+              "label": {
+                "fr": "Confier la reprise à Nora",
+                "en": "Hand recovery to Nora"
+              },
+              "to": "manual"
+            }
+          ],
+          "effects": []
+        },
+        "recovered": {
+          "phase": "outcome",
+          "tool": "Slack",
+          "title": {
+            "fr": "Reprendre sans créer de doublon.",
+            "en": "Resume without creating a duplicate."
+          },
+          "body": {
+            "fr": "La recherche retrouve GH-42 avec la même clé. Le workflow rattache cette issue, puis prépare la notification. L’issue existante est conservée.",
+            "en": "The lookup finds GH-42 with the same key. The workflow links that issue, then prepares the notification. The existing issue is retained."
+          },
+          "artifacts": [
+            "issue",
+            "slack"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "GitHub : issue existante réutilisée ; Freshdesk : lien réconcilié.",
+              "en": "GitHub: existing issue reused; Freshdesk: link reconciled."
+            }
+          ]
+        },
+        "manual": {
+          "phase": "outcome",
+          "tool": "Human",
+          "title": {
+            "fr": "Nora voit exactement où reprendre.",
+            "en": "Nora sees exactly where to resume."
+          },
+          "body": {
+            "fr": "Le dossier contient l’opération tentée et sa clé. Nora (support) vérifie GitHub avant de créer quoi que ce soit. Aucun message de succès ne part.",
+            "en": "The case contains the attempted operation and its key. Nora (support) checks GitHub before creating anything. No success notification is sent."
+          },
+          "artifacts": [
+            "outage"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Freshdesk : reprise manuelle ; écriture externe non confirmée.",
+              "en": "Freshdesk: manual recovery; external write unconfirmed."
+            }
+          ]
+        },
+        "rejected": {
+          "phase": "outcome",
+          "tool": "Freshdesk",
+          "title": {
+            "fr": "L’escalade s’arrête avant l’écriture.",
+            "en": "Escalation stops before the write."
+          },
+          "body": {
+            "fr": "Nora (support) demande une investigation complémentaire. Aucun ticket GitHub ni message Slack n’est créé par ce chemin.",
+            "en": "Nora (support) requests further investigation. This path creates no GitHub issue or Slack message."
+          },
+          "artifacts": [
+            "issue"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Freshdesk : support responsable ; dossier d’escalade conservé comme refusé.",
+              "en": "Freshdesk: support owns the case; escalation packet retained as rejected."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "update",
+      "title": {
+        "fr": "Une correction est annoncée",
+        "en": "A fix is announced"
+      },
+      "summary": {
+        "fr": "Vérifier avant de rassurer.",
+        "en": "Verify before reassuring."
+      },
+      "trigger": {
+        "fr": "GitHub signale la clôture de GH-42.",
+        "en": "GitHub reports GH-42 closed."
+      },
+      "inputs": [
+        "closed"
+      ],
+      "allowed": {
+        "fr": "Rechercher une preuve de déploiement ; préparer une mise à jour client.",
+        "en": "Look for deployment evidence; prepare a customer update."
+      },
+      "owner": {
+        "fr": "Malik confirme le déploiement ; Nora revoit le suivi ; Camille confirme le résultat.",
+        "en": "Malik confirms deployment; Nora reviews the follow-up; Camille confirms the outcome."
+      },
+      "expected": {
+        "fr": "Une information précise, avec le ticket ouvert tant que la reprise n’est pas confirmée.",
+        "en": "A precise update, with the ticket open until recovery is confirmed."
+      },
+      "failures": {
+        "fr": "Clôture sans preuve de déploiement : ne pas annoncer de résolution.",
+        "en": "Closure without deployment evidence: do not announce resolution."
+      },
+      "start": "start",
+      "nodes": {
+        "start": {
+          "phase": "event",
+          "tool": "GitHub",
+          "title": {
+            "fr": "L’issue est fermée. Le client attend encore.",
+            "en": "The issue is closed. The customer is still waiting."
+          },
+          "body": {
+            "fr": "Un événement reprend le dossier lié. Fusionner un correctif ne signifie pas qu’il est disponible chez Maison Orbe.",
+            "en": "An event resumes the linked case. Merging a fix does not mean it is available at Maison Orbe."
+          },
+          "artifacts": [
+            "closed"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Une preuve de déploiement arrive",
+                "en": "Deployment evidence arrives"
+              },
+              "to": "context"
+            },
+            {
+              "label": {
+                "fr": "Aucune preuve n’est disponible",
+                "en": "No evidence is available"
+              },
+              "to": "waiting"
+            }
+          ],
+          "effects": []
+        },
+        "waiting": {
+          "phase": "outcome",
+          "tool": "Slack",
+          "title": {
+            "fr": "Demander confirmation à l’ingénierie.",
+            "en": "Ask engineering for confirmation."
+          },
+          "body": {
+            "fr": "Malik (ingénierie) reçoit une demande de vérification. Le ticket reste en attente ingénierie ; aucun « problème résolu » n’est préparé.",
+            "en": "Malik (engineering) receives a request for verification. The ticket remains awaiting engineering; no “problem solved” response is prepared."
+          },
+          "artifacts": [
+            "closed"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Slack : confirmation demandée ; Freshdesk : attente conservée.",
+              "en": "Slack: confirmation requested; Freshdesk: waiting state retained."
+            }
+          ]
+        },
+        "context": {
+          "phase": "context",
+          "tool": "GitHub",
+          "title": {
+            "fr": "Le déploiement est documenté.",
+            "en": "Deployment is documented."
+          },
+          "body": {
+            "fr": "REL-241 confirme le déploiement et un contrôle ciblé. Le résultat métier reste à vérifier avec Camille.",
+            "en": "REL-241 confirms deployment and a targeted check. The business outcome still needs checking with Camille."
+          },
+          "artifacts": [
+            "release",
+            "closed"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Suivre le processus",
+                "en": "Follow the workflow"
+              },
+              "to": "review"
+            }
+          ],
+          "effects": []
+        },
+        "review": {
+          "phase": "review",
+          "tool": "Human",
+          "title": {
+            "fr": "Informer le client, puis vérifier avec lui.",
+            "en": "Update the customer, then check with them."
+          },
+          "body": {
+            "fr": "Nora (support) dispose des sources et d’un brouillon qui demande une confirmation, sans clore automatiquement le ticket.",
+            "en": "Nora (support) has the sources and a draft asking for confirmation, without automatically closing the ticket."
+          },
+          "artifacts": [
+            "followup",
+            "release"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Valider le suivi",
+                "en": "Approve the follow-up"
+              },
+              "to": "approved"
+            },
+            {
+              "label": {
+                "fr": "Demander une vérification supplémentaire",
+                "en": "Request an additional check"
+              },
+              "to": "rejected"
+            }
+          ],
+          "effects": [],
+          "messageState": "prepared"
+        },
+        "approved": {
+          "phase": "outcome",
+          "tool": "Freshdesk",
+          "title": {
+            "fr": "La boucle reste ouverte jusqu’au retour client.",
+            "en": "The loop stays open until the customer replies."
+          },
+          "body": {
+            "fr": "Le suivi est prêt pour Nora (support). La reprise technique et la résolution confirmée par le client restent deux faits distincts.",
+            "en": "The follow-up is ready for Nora (support). Technical recovery and customer-confirmed resolution remain distinct facts."
+          },
+          "artifacts": [
+            "followup"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Freshdesk : suivi validé, non envoyé ; confirmation client attendue.",
+              "en": "Freshdesk: follow-up approved, not sent; customer confirmation awaited."
+            }
+          ],
+          "messageState": "approved"
+        },
+        "rejected": {
+          "phase": "outcome",
+          "tool": "Human",
+          "title": {
+            "fr": "L’équipe vérifie avant de communiquer.",
+            "en": "The team checks before communicating."
+          },
+          "body": {
+            "fr": "Nora (support) demande à Malik (ingénierie) de vérifier la connexion concernée. Le brouillon reste non validé.",
+            "en": "Nora (support) asks Malik (engineering) to check the affected connection. The draft remains unapproved."
+          },
+          "artifacts": [
+            "release"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Freshdesk : revue en cours ; aucune clôture.",
+              "en": "Freshdesk: review in progress; no closure."
+            }
+          ],
+          "messageState": "prepared"
+        }
+      }
+    },
+    {
+      "id": "learning",
+      "title": {
+        "fr": "Les demandes révèlent un manque",
+        "en": "Requests reveal a gap"
+      },
+      "summary": {
+        "fr": "Améliorer avec une revue humaine.",
+        "en": "Improve through human review."
+      },
+      "trigger": {
+        "fr": "La revue des dossiers FD-102 et FD-103 fait apparaître une consigne ambiguë.",
+        "en": "Review of FD-102 and FD-103 reveals ambiguous guidance."
+      },
+      "inputs": [
+        "recurrence",
+        "guide1"
+      ],
+      "allowed": {
+        "fr": "Proposer une modification versionnée et son jeu de vérification.",
+        "en": "Propose a versioned change and its check set."
+      },
+      "owner": {
+        "fr": "Élise accepte, modifie ou refuse ; elle valide les vérifications avant activation.",
+        "en": "Élise accepts, edits or rejects; she validates checks before activation."
+      },
+      "expected": {
+        "fr": "Une consigne limitée au bon code et à la bonne version ; historique conservé.",
+        "en": "Guidance scoped to the right code and version; history retained."
+      },
+      "failures": {
+        "fr": "Généralisation non étayée, cas de régression en échec ou refus : v1 reste active.",
+        "en": "Unsupported generalisation, failed regression case or rejection: v1 stays active."
+      },
+      "start": "start",
+      "nodes": {
+        "start": {
+          "phase": "event",
+          "tool": "Knowledge",
+          "title": {
+            "fr": "Le travail passé devient matière à revue.",
+            "en": "Past work becomes material for review."
+          },
+          "body": {
+            "fr": "La récurrence suggère un manque dans KB-17. Elle ne justifie pas une règle appliquée à tous les clients.",
+            "en": "Recurrence suggests a gap in KB-17. It does not justify a rule applied to every customer."
+          },
+          "artifacts": [
+            "recurrence",
+            "guide1"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Examiner la proposition ciblée",
+                "en": "Inspect the scoped proposal"
+              },
+              "to": "review"
+            },
+            {
+              "label": {
+                "fr": "Examiner une proposition trop large",
+                "en": "Inspect an overbroad proposal"
+              },
+              "to": "unsafe"
+            }
+          ],
+          "effects": []
+        },
+        "unsafe": {
+          "phase": "review",
+          "tool": "Human",
+          "title": {
+            "fr": "Une mauvaise leçon doit pouvoir être refusée.",
+            "en": "A bad lesson must be rejectable."
+          },
+          "body": {
+            "fr": "Cette proposition conseille la même action pour tous les codes et supprime la validation. Élise (documentation) la refuse ; aucun apprentissage n’est activé.",
+            "en": "This proposal recommends the same action for every code and removes review. Élise (knowledge owner) rejects it; no learning is activated."
+          },
+          "artifacts": [
+            "badChange",
+            "guide1"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Refuser cette proposition",
+                "en": "Reject this proposal"
+              },
+              "to": "rejected"
+            },
+            {
+              "label": {
+                "fr": "La remplacer par une version ciblée",
+                "en": "Replace it with a scoped version"
+              },
+              "to": "review"
+            }
+          ],
+          "effects": []
+        },
+        "review": {
+          "phase": "review",
+          "tool": "Human",
+          "title": {
+            "fr": "La nouvelle consigne a un périmètre.",
+            "en": "The new guidance has a defined scope."
+          },
+          "body": {
+            "fr": "KB-17 v2 distingue les codes et conserve la revue humaine. Élise (documentation) peut l’accepter pour vérification, préciser son périmètre ou la refuser.",
+            "en": "KB-17 v2 distinguishes the codes and retains human review. Élise (knowledge owner) can accept it for checking, clarify its scope or reject it."
+          },
+          "artifacts": [
+            "guide2",
+            "guide1",
+            "recurrence"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Accepter pour vérification",
+                "en": "Accept for checking"
+              },
+              "to": "checks"
+            },
+            {
+              "label": {
+                "fr": "Préciser le périmètre avant validation",
+                "en": "Clarify scope before approval"
+              },
+              "to": "edited"
+            },
+            {
+              "label": {
+                "fr": "Refuser la modification",
+                "en": "Reject the change"
+              },
+              "to": "rejected"
+            }
+          ],
+          "effects": []
+        },
+        "edited": {
+          "phase": "review",
+          "tool": "Human",
+          "title": {
+            "fr": "La modification exige une nouvelle validation.",
+            "en": "The edit requires fresh approval."
+          },
+          "body": {
+            "fr": "Élise (documentation) ajoute explicitement : « aucune activation pour une autre version que Orders 2.4 ». Cette précision ne réutilise pas une approbation précédente.",
+            "en": "Élise (knowledge owner) explicitly adds: “no activation for any version other than Orders 2.4”. This clarification does not reuse an earlier approval."
+          },
+          "artifacts": [
+            "guide2"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Valider la précision et vérifier les cas",
+                "en": "Approve the clarification and check cases"
+              },
+              "to": "checks"
+            }
+          ],
+          "effects": []
+        },
+        "checks": {
+          "phase": "context",
+          "tool": "Knowledge",
+          "title": {
+            "fr": "Préserver ce qui fonctionnait déjà.",
+            "en": "Preserve what already worked."
+          },
+          "body": {
+            "fr": "Les cas connus, incomplets et hors périmètre sont vérifiés avant activation. Élise (documentation) vérifie les résultats et conserve les cas qui nécessitent encore une correction.",
+            "en": "Known, incomplete and out-of-scope cases are checked before activation. Élise (knowledge owner) reviews the results and retains cases that still need correction."
+          },
+          "artifacts": [
+            "regression",
+            "guide2"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Cas conformes : activer la version revue",
+                "en": "Cases pass: activate the reviewed version"
+              },
+              "to": "approved"
+            },
+            {
+              "label": {
+                "fr": "Un cas échoue : conserver v1",
+                "en": "A case fails: keep v1"
+              },
+              "to": "failed"
+            }
+          ],
+          "effects": []
+        },
+        "approved": {
+          "phase": "outcome",
+          "tool": "Knowledge",
+          "title": {
+            "fr": "Une amélioration approuvée devient utilisable.",
+            "en": "An approved improvement becomes usable."
+          },
+          "body": {
+            "fr": "Élise (documentation) active v2 après revue et vérification. v1 reste conservée ; les décisions passées ne sont pas réécrites.",
+            "en": "Élise (knowledge owner) activates v2 after review and checks. v1 is retained; past decisions are not rewritten."
+          },
+          "artifacts": [
+            "guide2",
+            "regression"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Documentation : v2 active ; proposition, auteur et vérifications liés.",
+              "en": "Knowledge: v2 active; proposal, reviewer and checks linked."
+            }
+          ]
+        },
+        "rejected": {
+          "phase": "outcome",
+          "tool": "Knowledge",
+          "title": {
+            "fr": "Le refus protège la prochaine réponse.",
+            "en": "Rejection protects the next response."
+          },
+          "body": {
+            "fr": "La proposition reste dans l’historique avec son refus. KB-17 v1 reste active et le prochain dossier conserve le chemin de revue habituel.",
+            "en": "The proposal stays in history with its rejection. KB-17 v1 stays active and the next case retains the usual review path."
+          },
+          "artifacts": [
+            "guide1",
+            "recurrence"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Documentation : v1 active ; aucune nouvelle règle appliquée.",
+              "en": "Knowledge: v1 active; no new rule applied."
+            }
+          ]
+        },
+        "failed": {
+          "phase": "outcome",
+          "tool": "Knowledge",
+          "title": {
+            "fr": "Un échec empêche l’activation.",
+            "en": "A failure prevents activation."
+          },
+          "body": {
+            "fr": "Le cas hors périmètre révèle une réponse inadaptée dans cette branche. Élise (documentation) doit revoir la proposition. v1 reste active.",
+            "en": "The out-of-scope case reveals unsuitable guidance in this branch. Élise (knowledge owner) must revise the proposal. v1 stays active."
+          },
+          "artifacts": [
+            "regression",
+            "guide1"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Documentation : activation bloquée ; échec conservé pour correction.",
+              "en": "Knowledge: activation blocked; failure retained for correction."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "later",
+      "title": {
+        "fr": "Le ticket suivant bénéficie de la revue",
+        "en": "The next ticket benefits from review"
+      },
+      "summary": {
+        "fr": "Comparer avant et après.",
+        "en": "Compare before and after."
+      },
+      "trigger": {
+        "fr": "FD-104 arrive avec code, version et identifiant d’exécution.",
+        "en": "FD-104 arrives with code, version and run identifier."
+      },
+      "inputs": [
+        "ticket104",
+        "guide1",
+        "guide2"
+      ],
+      "allowed": {
+        "fr": "Appliquer uniquement la version active ; proposer un rattachement sans doublon.",
+        "en": "Apply only the active version; propose linking without duplication."
+      },
+      "owner": {
+        "fr": "Nora valide la nouvelle escalade. L’activation de v2 suppose la revue réussie du scénario précédent.",
+        "en": "Nora approves the new escalation. Activating v2 assumes successful review in the preceding scenario."
+      },
+      "expected": {
+        "fr": "La version approuvée change la route et les sources, sans supprimer le contrôle.",
+        "en": "The approved version changes routing and evidence without removing control."
+      },
+      "failures": {
+        "fr": "Version différente, retrait de v2 ou information manquante : revenir à la revue, sans réutiliser une conclusion passée.",
+        "en": "Different version, v2 rollback or missing information: return to review without reusing a past conclusion."
+      },
+      "start": "start",
+      "nodes": {
+        "start": {
+          "phase": "event",
+          "tool": "Freshdesk",
+          "title": {
+            "fr": "Les mêmes informations, deux routes possibles.",
+            "en": "The same information, two possible routes."
+          },
+          "body": {
+            "fr": "Comparez le parcours avec v1 et celui après activation approuvée de v2. Cette comparaison préparée ne mesure pas un gain réel.",
+            "en": "Compare the v1 route with the route after approved activation of v2. This prepared comparison does not measure a real benefit."
+          },
+          "artifacts": [
+            "ticket104"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Avant : KB-17 v1 active",
+                "en": "Before: KB-17 v1 active"
+              },
+              "to": "before"
+            },
+            {
+              "label": {
+                "fr": "Après : KB-17 v2 approuvée et active",
+                "en": "After: KB-17 v2 approved and active"
+              },
+              "to": "after"
+            }
+          ],
+          "effects": []
+        },
+        "before": {
+          "phase": "outcome",
+          "tool": "Human",
+          "title": {
+            "fr": "La source ne couvre pas ce code.",
+            "en": "The source does not cover this code."
+          },
+          "body": {
+            "fr": "Avec v1, le workflow trouve une procédure pour AUTH_EXPIRED seulement. Nora (support) doit analyser CURSOR_STALLED et préparer le dossier d’escalade.",
+            "en": "With v1, the workflow finds a procedure only for AUTH_EXPIRED. Nora (support) needs to investigate CURSOR_STALLED and prepare the escalation packet."
+          },
+          "artifacts": [
+            "guide1",
+            "ticket104"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Freshdesk : revue manuelle requise ; aucune réautorisation proposée sans preuve.",
+              "en": "Freshdesk: manual review required; no unsupported reauthorisation proposed."
+            }
+          ]
+        },
+        "after": {
+          "phase": "context",
+          "tool": "Knowledge",
+          "title": {
+            "fr": "Une règle approuvée reconnaît le signal.",
+            "en": "Approved guidance recognises the signal."
+          },
+          "body": {
+            "fr": "Après la revue du scénario précédent, v2 couvre exactement Orders 2.4 et CURSOR_STALLED. Le workflow prépare le rattachement à GH-42.",
+            "en": "After review in the preceding scenario, v2 covers exactly Orders 2.4 and CURSOR_STALLED. The workflow prepares a link to GH-42."
+          },
+          "artifacts": [
+            "guide2",
+            "escalation104"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Suivre le processus",
+                "en": "Follow the workflow"
+              },
+              "to": "review"
+            },
+            {
+              "label": {
+                "fr": "Retirer v2 et revenir à v1",
+                "en": "Roll back v2 and return to v1"
+              },
+              "to": "rollback"
+            }
+          ],
+          "effects": []
+        },
+        "review": {
+          "phase": "review",
+          "tool": "Human",
+          "title": {
+            "fr": "L’expérience aide la préparation, pas l’autorité.",
+            "en": "Experience helps preparation, not authority."
+          },
+          "body": {
+            "fr": "Nora (support) revoit le rattachement et le contexte actuel. La résolution de FD-103 ne permet pas de déclarer FD-104 résolu.",
+            "en": "Nora (support) reviews the link and current context. Resolution of FD-103 does not establish that FD-104 is resolved."
+          },
+          "artifacts": [
+            "escalation104",
+            "ticket104"
+          ],
+          "actions": [
+            {
+              "label": {
+                "fr": "Valider le rattachement",
+                "en": "Approve the link"
+              },
+              "to": "approved"
+            },
+            {
+              "label": {
+                "fr": "Refuser et vérifier le contexte",
+                "en": "Reject and check the context"
+              },
+              "to": "rejected"
+            }
+          ],
+          "effects": []
+        },
+        "approved": {
+          "phase": "outcome",
+          "tool": "GitHub",
+          "title": {
+            "fr": "Le nouveau dossier rejoint l’investigation.",
+            "en": "The new case joins the investigation."
+          },
+          "body": {
+            "fr": "FD-104 est rattaché à GH-42. La demande de vérification garde ses preuves et sa décision humaine. Le client attend encore la résolution.",
+            "en": "FD-104 is linked to GH-42. The verification request retains its evidence and human decision. The customer still awaits resolution."
+          },
+          "artifacts": [
+            "escalation104"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "GitHub : rattachement proposé validé ; Freshdesk : suivi ingénierie.",
+              "en": "GitHub: proposed link approved; Freshdesk: engineering follow-up."
+            }
+          ]
+        },
+        "rejected": {
+          "phase": "outcome",
+          "tool": "Human",
+          "title": {
+            "fr": "Un nouveau cas mérite sa propre décision.",
+            "en": "A new case needs its own decision."
+          },
+          "body": {
+            "fr": "Nora (support) refuse le rattachement pour examiner le contexte. La documentation reste disponible, mais ne force aucune action.",
+            "en": "Nora (support) rejects the link to examine the context. Guidance stays available but forces no action."
+          },
+          "artifacts": [
+            "ticket104"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Freshdesk : reprise humaine ; aucun rattachement effectué.",
+              "en": "Freshdesk: human takeover; no link created."
+            }
+          ]
+        },
+        "rollback": {
+          "phase": "outcome",
+          "tool": "Knowledge",
+          "title": {
+            "fr": "Revenir à une version connue.",
+            "en": "Return to a known version."
+          },
+          "body": {
+            "fr": "Dans cette branche, Élise (documentation) retire v2. Les nouveaux dossiers utilisent v1 et la revue manuelle. L’historique des cas traités avec v2 reste intact.",
+            "en": "In this branch, Élise (knowledge owner) rolls back v2. New cases use v1 and manual review. The history of cases handled with v2 remains intact."
+          },
+          "artifacts": [
+            "guide1",
+            "guide2"
+          ],
+          "actions": [],
+          "effects": [
+            {
+              "fr": "Documentation : v1 réactivée ; décisions antérieures conservées.",
+              "en": "Knowledge: v1 reactivated; earlier decisions preserved."
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "commercial": {
+    "founders": [
+      {
+        "name": "Julien Thomas",
+        "role": {
+          "fr": "Opérations et relation client",
+          "en": "Operations and customer relations"
+        },
+        "body": {
+          "fr": "A dirigé la relation client, le support et les projets complexes chez un éditeur de logiciels.",
+          "en": "Led customer relations, support and complex projects at a software company."
+        }
+      },
+      {
+        "name": "Stéphane Marin",
+        "role": {
+          "fr": "Développement et IA",
+          "en": "Engineering and AI"
+        },
+        "body": {
+          "fr": "Y dirigeait les équipes de développement, dont la R&D et le machine learning.",
+          "en": "Led its development teams, including R&D and machine learning."
+        }
+      }
+    ],
+    "delivery": [
+      {
+        "title": {
+          "fr": "Comprendre et mesurer",
+          "en": "Understand and measure"
+        },
+        "body": {
+          "fr": "Repérer le travail récurrent, ses exceptions et son coût actuel.",
+          "en": "Identify recurring work, its exceptions and its current cost."
+        }
+      },
+      {
+        "title": {
+          "fr": "Relier les outils",
+          "en": "Connect the tools"
+        },
+        "body": {
+          "fr": "Définir les sources, les accès et les validations pour le processus retenu.",
+          "en": "Define sources, access and approvals for the selected process."
+        }
+      },
+      {
+        "title": {
+          "fr": "Tester puis déployer",
+          "en": "Test, then deploy"
+        },
+        "body": {
+          "fr": "Vérifier les cas courants, les refus et les pannes avant la mise en service.",
+          "en": "Check normal cases, rejections and outages before going live."
+        }
+      },
+      {
+        "title": {
+          "fr": "Vérifier le résultat",
+          "en": "Evaluate the result"
+        },
+        "body": {
+          "fr": "Comparer au point de départ, en incluant la revue et les reprises humaines.",
+          "en": "Compare against the baseline, including human review and rework."
+        }
+      }
+    ],
+    "pains": [
+      {
+        "id": "repetition",
+        "scenario": "routine",
+        "node": "context",
+        "label": {
+          "fr": "On répond toujours aux mêmes questions",
+          "en": "We answer the same questions repeatedly"
+        }
+      },
+      {
+        "id": "expertise",
+        "scenario": "context",
+        "node": "context",
+        "label": {
+          "fr": "Il faut demander à la collègue qui sait",
+          "en": "We need the colleague who knows"
+        }
+      },
+      {
+        "id": "escalation",
+        "scenario": "defect",
+        "node": "context",
+        "label": {
+          "fr": "Il faut coordonner avec l’ingénierie",
+          "en": "We need to coordinate with engineering"
+        }
+      }
+    ],
+    "proofLinks": [
+      {
+        "scenario": "routine",
+        "node": "stale",
+        "label": {
+          "fr": "La documentation est obsolète",
+          "en": "The guidance is outdated"
+        }
+      },
+      {
+        "scenario": "context",
+        "node": "mismatch",
+        "label": {
+          "fr": "La configuration du client a changé",
+          "en": "The customer configuration changed"
+        }
+      },
+      {
+        "scenario": "context",
+        "node": "refused",
+        "label": {
+          "fr": "Le partage de la consigne est refusé",
+          "en": "The guidance change is rejected"
+        }
+      },
+      {
+        "scenario": "defect",
+        "node": "unavailable",
+        "label": {
+          "fr": "GitHub ne répond pas",
+          "en": "GitHub is unavailable"
+        }
+      }
+    ]
+  },
+  "impacts": {
+    "routine": {
+      "prepare": {
+        "fr": "Une réponse sourcée depuis la documentation validée.",
+        "en": "A response grounded in approved guidance."
+      },
+      "decide": {
+        "fr": "Valider, modifier ou refuser la réponse.",
+        "en": "Approve, edit or reject the response."
+      },
+      "benefit": {
+        "fr": "Éviter de reconstruire chaque réponse connue.",
+        "en": "Avoid rebuilding each known answer."
+      },
+      "metric": {
+        "fr": "Temps de préparation + revue par réponse.",
+        "en": "Preparation + review time per response."
+      }
+    },
+    "missing": {
+      "prepare": {
+        "fr": "Une demande ciblée et la reprise à réception des éléments.",
+        "en": "A focused information request and resumption when details arrive."
+      },
+      "decide": {
+        "fr": "Quelles informations demander au client.",
+        "en": "Which information to request from the customer."
+      },
+      "benefit": {
+        "fr": "Limiter les allers-retours sans information utile.",
+        "en": "Reduce exchanges that add no useful information."
+      },
+      "metric": {
+        "fr": "Échanges avant qualification complète du ticket.",
+        "en": "Exchanges before the ticket is fully qualified."
+      }
+    },
+    "defect": {
+      "prepare": {
+        "fr": "Le symptôme, les essais et les preuves dans un dossier lié au ticket.",
+        "en": "Symptoms, attempted fixes and evidence in a case linked to the ticket."
+      },
+      "decide": {
+        "fr": "Autoriser l’escalade ; l’ingénierie garde le diagnostic et la priorité.",
+        "en": "Authorise escalation; engineering retains diagnosis and priority."
+      },
+      "benefit": {
+        "fr": "Éviter à l’ingénierie de reconstituer le dossier.",
+        "en": "Avoid making engineering reconstruct the case."
+      },
+      "metric": {
+        "fr": "Temps de préparation et demandes de contexte supplémentaires.",
+        "en": "Preparation time and requests for additional context."
+      }
+    },
+    "update": {
+      "prepare": {
+        "fr": "Un suivi client après vérification du déploiement.",
+        "en": "Customer follow-up after deployment evidence is checked."
+      },
+      "decide": {
+        "fr": "Valider le message et vérifier la reprise avec le client.",
+        "en": "Approve the message and check recovery with the customer."
+      },
+      "benefit": {
+        "fr": "Réduire les suivis oubliés après une correction.",
+        "en": "Reduce missed follow-ups after a fix."
+      },
+      "metric": {
+        "fr": "Délai entre déploiement vérifié et suivi client.",
+        "en": "Time from verified deployment to customer follow-up."
+      }
+    },
+    "learning": {
+      "prepare": {
+        "fr": "Une évolution ciblée de la documentation et ses cas de test.",
+        "en": "A scoped guidance change and its test cases."
+      },
+      "decide": {
+        "fr": "Accepter, modifier, refuser ou retirer la nouvelle version.",
+        "en": "Accept, edit, reject or roll back the new version."
+      },
+      "benefit": {
+        "fr": "Rendre la résolution réutilisable dans un périmètre connu.",
+        "en": "Make the resolution reusable within a known scope."
+      },
+      "metric": {
+        "fr": "Réutilisation approuvée et corrections nécessaires.",
+        "en": "Approved reuse and corrections required."
+      }
+    },
+    "later": {
+      "prepare": {
+        "fr": "Le rattachement à un problème connu avec la règle active.",
+        "en": "A link to a known issue using the active guidance."
+      },
+      "decide": {
+        "fr": "Vérifier que le nouveau ticket correspond réellement au cas.",
+        "en": "Check that the new ticket really matches the case."
+      },
+      "benefit": {
+        "fr": "Éviter de repartir de zéro sur un incident récurrent.",
+        "en": "Avoid starting from scratch on a recurring incident."
+      },
+      "metric": {
+        "fr": "Temps de qualification et rattachements corrigés.",
+        "en": "Qualification time and corrected links."
+      }
+    },
+    "context": {
+      "prepare": {
+        "fr": "L’historique client, la configuration et les sources produit.",
+        "en": "Customer history, configuration and product sources."
+      },
+      "decide": {
+        "fr": "Vérifier ce qui s’applique ; approuver le partage.",
+        "en": "Check what applies; approve sharing."
+      },
+      "benefit": {
+        "fr": "Moins dépendre de la mémoire d’une seule personne.",
+        "en": "Depend less on one person’s memory."
+      },
+      "metric": {
+        "fr": "Temps de recherche et sollicitations des agents expérimentés.",
+        "en": "Search time and requests to experienced agents."
+      }
+    }
+  },
+  "updated": "2026-11-30",
+  "schemaVersion": 2,
+  "provenance": {
+    "companyFacts": {
+      "status": "reported",
+      "paths": [
+        "commercial.founders",
+        "contact"
+      ],
+      "source": "Studio brand and founder-reviewed website records; name and booking destination corrected or supplied by the user on 2026-11-30"
+    },
+    "demonstration": {
+      "status": "illustrative",
+      "fictional": true,
+      "liveIntegrations": false,
+      "paths": [
+        "business",
+        "artifacts",
+        "scenarios",
+        "journey"
+      ],
+      "description": {
+        "fr": "Les entreprises, personnes du cas et messages sont conçus pour cette démonstration.",
+        "en": "The case companies, characters and messages are authored for this demonstration."
+      }
+    },
+    "intendedBenefits": {
+      "status": "objectives_to_validate",
+      "paths": [
+        "impacts",
+        "journey[*].impact",
+        "metrics"
+      ],
+      "description": {
+        "fr": "Objectifs et définitions de mesure, sans résultat client observé.",
+        "en": "Objectives and measurement definitions, with no observed customer results."
+      }
+    },
+    "measuredResults": {
+      "status": "not_measured",
+      "values": null
+    },
+    "deliveryApproach": {
+      "status": "proposed_service_scope",
+      "paths": [
+        "commercial.delivery"
+      ],
+      "description": {
+        "fr": "Une méthode proposée ; le périmètre est convenu avec le client.",
+        "en": "A proposed approach; scope is agreed with the customer."
+      }
+    }
+  },
+  "messageLifecycle": [
+    {
+      "id": "prepared",
+      "label": {
+        "fr": "Préparé",
+        "en": "Prepared"
+      },
+      "definition": {
+        "fr": "Un brouillon existe. Aucun envoi.",
+        "en": "A draft exists. Nothing is sent."
+      },
+      "shownInDemo": true
+    },
+    {
+      "id": "approved",
+      "label": {
+        "fr": "Approuvé",
+        "en": "Approved"
+      },
+      "definition": {
+        "fr": "Le support a validé cette version. L’envoi reste une action distincte.",
+        "en": "Support approved this version. Sending remains a separate action."
+      },
+      "shownInDemo": true
+    },
+    {
+      "id": "sent",
+      "label": {
+        "fr": "Envoyé",
+        "en": "Sent"
+      },
+      "definition": {
+        "fr": "La transmission est effectuée, automatiquement ou par une personne.",
+        "en": "The message has been sent, automatically or by a person."
+      },
+      "shownInDemo": true
+    },
+    {
+      "id": "recovery_confirmed",
+      "label": {
+        "fr": "Reprise confirmée",
+        "en": "Recovery confirmed"
+      },
+      "definition": {
+        "fr": "Le client confirme que son service fonctionne de nouveau.",
+        "en": "The customer confirms that the service works again."
+      },
+      "shownInDemo": false
+    }
+  ],
+  "journey": [
+    {
+      "id": "ticket",
+      "tool": "Freshdesk",
+      "kind": "automatic",
+      "scenario": "routine",
+      "node": "context",
+      "title": {
+        "fr": "La question est déjà connue",
+        "en": "The question is familiar"
+      },
+      "short": {
+        "fr": "Le ticket déclenche la recherche.",
+        "en": "The ticket triggers retrieval."
+      },
+      "body": {
+        "fr": "Un client demande comment rétablir sa connexion. La réponse existe dans la documentation.",
+        "en": "A customer asks how to restore a connection. The answer exists in the documentation."
+      },
+      "impact": {
+        "prepare": {
+          "fr": "Une réponse sourcée depuis la documentation validée.",
+          "en": "A response grounded in approved guidance."
+        },
+        "decide": {
+          "fr": "Valider, modifier ou refuser la réponse.",
+          "en": "Approve, edit or reject the response."
+        },
+        "benefit": {
+          "fr": "Éviter de reconstruire chaque réponse connue.",
+          "en": "Avoid rebuilding each known answer."
+        },
+        "metric": {
+          "fr": "Temps de préparation + revue par réponse.",
+          "en": "Preparation + review time per response."
+        }
+      }
+    },
+    {
+      "id": "answer",
+      "tool": "Knowledge · Freshdesk",
+      "kind": "humanGate",
+      "scenario": "routine",
+      "node": "review",
+      "title": {
+        "fr": "La réponse est prête à revoir",
+        "en": "The answer is ready to review"
+      },
+      "short": {
+        "fr": "Source et contexte sont vérifiés.",
+        "en": "Source and context are checked."
+      },
+      "body": {
+        "fr": "Le brouillon cite la procédure applicable. Une source obsolète ou un contexte différent bloque la réponse standard.",
+        "en": "The draft cites applicable guidance. An outdated source or different context blocks the standard answer."
+      },
+      "impact": {
+        "prepare": {
+          "fr": "Un brouillon et sa source.",
+          "en": "A draft and its source."
+        },
+        "decide": {
+          "fr": "Valider, corriger ou demander une clarification.",
+          "en": "Approve, edit or request clarification."
+        },
+        "benefit": {
+          "fr": "Éviter de réécrire la même consigne.",
+          "en": "Avoid rewriting the same guidance."
+        },
+        "metric": {
+          "fr": "Temps de traitement, revue comprise.",
+          "en": "Handling time, including review."
+        }
+      }
+    },
+    {
+      "id": "context",
+      "tool": "Freshdesk · Knowledge",
+      "kind": "automatic",
+      "scenario": "context",
+      "node": "context",
+      "title": {
+        "fr": "Un autre cas exige du contexte",
+        "en": "Another case needs context"
+      },
+      "short": {
+        "fr": "Historique et configuration réunis.",
+        "en": "History and configuration gathered."
+      },
+      "body": {
+        "fr": "Alex découvre le compte. Le ticket précédent et la configuration expliquent ce qu’il faut vérifier.",
+        "en": "Alex is new to the account. The earlier ticket and configuration explain what needs checking."
+      },
+      "impact": {
+        "prepare": {
+          "fr": "L’historique client, la configuration et les sources produit.",
+          "en": "Customer history, configuration and product sources."
+        },
+        "decide": {
+          "fr": "Vérifier ce qui s’applique ; approuver le partage.",
+          "en": "Check what applies; approve sharing."
+        },
+        "benefit": {
+          "fr": "Moins dépendre de la mémoire d’une seule personne.",
+          "en": "Depend less on one person’s memory."
+        },
+        "metric": {
+          "fr": "Temps de recherche et sollicitations des agents expérimentés.",
+          "en": "Search time and requests to experienced agents."
+        }
+      }
+    },
+    {
+      "id": "expert",
+      "tool": "Slack · Human",
+      "kind": "humanGate",
+      "scenario": "context",
+      "node": "review",
+      "title": {
+        "fr": "Nora explique la résolution",
+        "en": "Nora explains the resolution"
+      },
+      "short": {
+        "fr": "L’expérience devient explicite.",
+        "en": "Experience becomes explicit."
+      },
+      "body": {
+        "fr": "Nora connaît ce client. Elle explique la vérification du fichier ; le client confirme ensuite la reprise.",
+        "en": "Nora knows this customer. She explains the file check; the customer later confirms recovery."
+      },
+      "impact": {
+        "prepare": {
+          "fr": "Les faits connus et la question encore ouverte.",
+          "en": "Known facts and the remaining question."
+        },
+        "decide": {
+          "fr": "Nora confirme le raisonnement et ses limites.",
+          "en": "Nora confirms the reasoning and its limits."
+        },
+        "benefit": {
+          "fr": "Capter ce qui dépendait de sa mémoire.",
+          "en": "Capture what depended on her memory."
+        },
+        "metric": {
+          "fr": "Temps d’assistance demandé à Nora.",
+          "en": "Assistance time requested from Nora."
+        }
+      }
+    },
+    {
+      "id": "learning",
+      "tool": "Knowledge",
+      "kind": "humanGate",
+      "scenario": "context",
+      "node": "knowledge_review",
+      "title": {
+        "fr": "L’explication devient une consigne",
+        "en": "The explanation becomes guidance"
+      },
+      "short": {
+        "fr": "Périmètre, revue et vérifications.",
+        "en": "Scope, review and checks."
+      },
+      "body": {
+        "fr": "Après résolution, le workflow propose une consigne réservée à ce compte et à cette configuration.",
+        "en": "After resolution, the workflow proposes guidance restricted to this account and configuration."
+      },
+      "impact": {
+        "prepare": {
+          "fr": "Une consigne sourcée, ses exceptions et ses tests.",
+          "en": "Sourced guidance, exceptions and checks."
+        },
+        "decide": {
+          "fr": "Élise valide ou refuse avant activation.",
+          "en": "Élise approves or rejects before activation."
+        },
+        "benefit": {
+          "fr": "Partager un savoir vérifié.",
+          "en": "Share verified knowledge."
+        },
+        "metric": {
+          "fr": "Temps de revue et corrections nécessaires.",
+          "en": "Review time and required corrections."
+        }
+      }
+    },
+    {
+      "id": "next",
+      "tool": "Freshdesk · Knowledge",
+      "kind": "eventResume",
+      "scenario": "context",
+      "node": "next_case",
+      "title": {
+        "fr": "Alex traite le ticket suivant",
+        "en": "Alex handles the next ticket"
+      },
+      "short": {
+        "fr": "La consigne aide un autre agent.",
+        "en": "The guidance helps another agent."
+      },
+      "body": {
+        "fr": "Un nouveau ticket arrive. Alex retrouve la consigne validée et vérifie que le contexte correspond toujours.",
+        "en": "A new ticket arrives. Alex retrieves approved guidance and checks that the context still matches."
+      },
+      "impact": {
+        "prepare": {
+          "fr": "La consigne et la configuration actuelle.",
+          "en": "Guidance and the current configuration."
+        },
+        "decide": {
+          "fr": "Alex revoit la réponse ou demande une investigation.",
+          "en": "Alex reviews the answer or requests investigation."
+        },
+        "benefit": {
+          "fr": "Traiter ce cas sans solliciter Nora.",
+          "en": "Handle this case without involving Nora."
+        },
+        "metric": {
+          "fr": "Autonomie, temps de revue et recontacts.",
+          "en": "Autonomy, review time and repeat contacts."
+        }
+      }
+    }
+  ]
+}

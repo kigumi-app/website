@@ -1,5 +1,8 @@
 # Deploying kigumi.app
 
+For the bilingual interactive support walkthrough, its content sources, routes,
+and checks, see [Support walkthrough maintenance](docs/support-showcase.md).
+
 The site is an Astro 5 static build. Hosting target: **Cloudflare Pages**,
 git-connected, auto-deploy on push to `main`. Writing a markdown file in
 `src/content/essays/` and pushing is the entire publish workflow.

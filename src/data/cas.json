@@ -59,25 +59,25 @@
       "niveau": 1,
       "page": "service-client.html",
       "public": "Éditeurs et services récurrents",
-      "titre": "Votre service client répond toujours aux mêmes questions",
-      "accroche": "Les outils du marché vous font répondre plus vite. Aucun ne vous dit pourquoi elles arrivent.",
+      "titre": "Votre support répond toujours aux mêmes questions",
+      "accroche": "Les réponses existent dans la documentation. Vos agents passent encore du temps à les retrouver et à les répéter.",
       "mesure": [
-        "Le volume mensuel de demandes",
-        "La part de demandes répétitives",
-        "Le volume qui disparaît une fois les causes corrigées"
+        "Le temps de traitement des demandes récurrentes, revue comprise",
+        "Les corrections apportées aux réponses proposées",
+        "Les recontacts et les réouvertures pour le même problème"
       ],
-      "mecanisme": "Un agent qui qualifie et route les demandes, répond sur les cas déjà traités, et vous remet chaque mois ce qui, en amont, les provoque.",
+      "mecanisme": "Un workflow relie documentation et contexte client pour préparer une réponse sourcée. Le support vérifie, corrige ou refuse avant envoi.",
       "en": {
         "slug": "recurring-services",
         "public": "Software publishers and recurring services",
-        "titre": "Your customer service keeps answering the same questions",
-        "accroche": "Off-the-shelf tools help you answer faster. None of them tells you why the questions keep coming.",
+        "titre": "Your support team answers the same questions repeatedly",
+        "accroche": "The answers exist in the documentation. Your agents still spend time finding and repeating them.",
         "mesure": [
-          "Monthly request volume",
-          "Share of repetitive requests",
-          "Volume that disappears once the causes are fixed"
+          "Handling time for recurring requests, including review",
+          "Corrections to proposed responses",
+          "Repeat contacts and reopened tickets for the same issue"
         ],
-        "mecanisme": "An agent that qualifies and routes requests, answers the cases already handled, and gives you every month what is causing them upstream."
+        "mecanisme": "A workflow connects documentation and customer context to prepare a sourced response. Support reviews, edits or rejects it before sending."
       }
     },
     {
@@ -352,21 +352,23 @@
       "id": "documentation",
       "niveau": 2,
       "public": "Direction de la relation client",
-      "titre": "Votre documentation est périmée avant d'avoir servi",
-      "accroche": "Les bonnes réponses sont dans les tickets déjà traités. La base de connaissance, elle, date de la dernière fois que quelqu'un a eu le temps.",
-      "mecanisme": "Un agent qui repère les réponses récurrentes dans les échanges réels, propose les articles à créer ou à corriger, et signale ceux que plus personne n'utilise.",
+      "titre": "Le savoir client repose sur quelques personnes",
+      "accroche": "L’historique des clients et les particularités du produit restent dans la tête des collègues expérimentés. En leur absence, les autres agents doivent tout reconstituer.",
+      "mecanisme": "Le workflow rassemble les sources autorisées et propose une consigne à partir de la résolution. Une personne valide son périmètre avant qu’un autre agent puisse la réutiliser.",
       "mesure": [
-        "La part des demandes résolues sans intervention humaine",
-        "L'âge moyen des articles consultés"
+        "Le temps de recherche du contexte client",
+        "Les cas éligibles résolus sans solliciter un agent expérimenté",
+        "Le temps d’assistance et de revue des nouvelles consignes"
       ],
       "en": {
         "public": "Customer relations",
-        "titre": "Your documentation is out of date before it is ever used",
-        "accroche": "The right answers are in tickets already handled. The knowledge base dates from the last time someone had the time.",
-        "mecanisme": "An agent that spots recurring answers in real exchanges, suggests the articles to create or fix, and flags the ones nobody uses any more.",
+        "titre": "Customer knowledge depends on a few people",
+        "accroche": "Customer history and product details remain with experienced colleagues. In their absence, other agents must reconstruct the context.",
+        "mecanisme": "The workflow gathers authorised sources and proposes guidance from the resolution. A person approves its scope before another agent can reuse it.",
         "mesure": [
-          "Share of requests resolved without human intervention",
-          "Average age of the articles consulted"
+          "Time spent finding customer context",
+          "Eligible cases resolved without involving an experienced agent",
+          "Assistance time and effort reviewing new guidance"
         ]
       }
     },
@@ -639,21 +641,21 @@
     },
     {
       "nom": "Direction de la relation client",
-      "texte": "Votre équipe répond vite. Elle répond surtout aux mêmes questions chaque semaine, et personne ne vous dit pourquoi elles arrivent.",
+      "texte": "Les demandes connues occupent votre équipe. Pour les cas complexes, il faut retrouver le contexte et solliciter les collègues qui connaissent le client.",
       "cas": [
         "service-client",
         "documentation",
         "retention"
       ],
       "slug": "direction-relation-client",
-      "h1": "Votre équipe répond vite. Elle répond surtout aux mêmes questions.",
-      "chapo": "Les bonnes réponses existent, dans les demandes déjà traitées. La documentation, elle, date de la dernière fois que quelqu'un a eu le temps.",
+      "h1": "Les mêmes questions. Les mêmes collègues sollicités.",
+      "chapo": "Quand recruter est difficile, les réponses répétées et le contexte à retrouver pèsent sur l’équipe. Explorez comment préparer les réponses et partager le savoir, en gardant les décisions humaines.",
       "en": {
         "slug": "customer-relations",
         "nom": "Customer relations",
-        "texte": "Your team answers fast. Mostly it answers the same questions every week, and nobody tells you why they keep coming.",
-        "h1": "Your team answers fast. Mostly it answers the same questions.",
-        "chapo": "The right answers exist, in requests already handled. The documentation dates from the last time someone had the time."
+        "texte": "Known requests occupy your team. Complex cases require finding context and asking the colleagues who know the customer.",
+        "h1": "The same questions. The same colleagues asked for help.",
+        "chapo": "When hiring is difficult, repeated answers and missing context put pressure on the team. Explore how to prepare responses and share knowledge while keeping decisions with people."
       }
     },
     {
