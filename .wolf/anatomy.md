@@ -1,16 +1,17 @@
 # anatomy.md
 
-> Project structure index. Kigumi marketing site — Astro 5 static, deployed
-> on Cloudflare Pages (kigumi.app). Migrated from hand-written HTML 2026-05-18.
+> Project structure index. Kigumi marketing site — Astro 7 static, deployed
+> with Cloudflare Workers Static Assets (kigumi.app). Config entries updated 2026-11-30;
+> older component/content entries below retain the original migration layout.
 
 ## Config & deploy (~1.5K tok total)
 
-- `package.json` — Astro 5 + @astrojs/mdx + sitemap + rss; scripts dev/build/preview/check; Node ≥20.3.
+- `package.json` — Astro 7 + MDX 8 + sitemap + RSS; scripts dev/build/preview/check/test:support; Node ≥22.23.4.
 - `astro.config.mjs` — site=https://kigumi.app, static output, mdx + sitemap integrations.
 - `tsconfig.json` — extends astro/tsconfigs/strict.
-- `.nvmrc` — `20` (Cloudflare build Node version; local machine is 25).
+- `.nvmrc` — `22.23.4` (local and Cloudflare build version).
 - `.gitignore` — node_modules/, dist/, .astro/, .DS_Store.
-- `DEPLOY.md` — Cloudflare Pages build settings + DNS cutover checklist + rollback + publish workflow. READ before any deploy question.
+- `DEPLOY.md` — Current Workers build settings and security verification; historical Pages migration/rollback notes are explicitly separated. READ before any deploy question.
 - `scripts/build-og.mjs` — rasterizes public/og-default.svg → og-default.png via sharp. Run after editing the SVG.
 
 ## Layout & components (~4K tok)
@@ -50,3 +51,11 @@
 
 - `index.html`, `how-it-works.html`, `style.css`, `CNAME` — original GitHub Pages site. Kept so kigumi.app keeps serving until Cloudflare preview is validated. `dist/` is gitignored so GitHub Pages still serves these from main.
 - `DESIGN.md`, `PRODUCT.md` — design system + positioning reference (authoritative: ../kigumi/DESIGN.md, ../kigumi/STYLE.md).
+
+## Security update verification (2026-11-30)
+
+- `package-lock.json` — npm dependency graph; inspect every installed copy when checking security advisories.
+- `docs/support-showcase.md` — current support routes and browser verification runbook.
+- `scripts/test-support.mjs` — bilingual state, choice, evidence, responsive and no-JavaScript browser checks (~2K tokens).
+- `scripts/reference.mjs` — whole-site browser structure and screenshot comparison (~2K tokens); tracked baseline predates current main.
+- `wrangler.jsonc`, `worker/index.js` — static asset deployment and homepage language redirect.

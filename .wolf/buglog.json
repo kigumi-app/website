@@ -112,6 +112,54 @@
       "related_bugs": [],
       "occurrences": 1,
       "last_seen": "2026-10-20"
+    },
+    {
+      "id": "bug-008",
+      "timestamp": "2026-11-30",
+      "error_message": "58 open Dependabot alerts across 16 npm packages, including critical AVIF image optimization RCE",
+      "file": "package.json; package-lock.json; .nvmrc; astro.config.mjs",
+      "root_cause": "Astro 6.4.4 and older locked runtime/build-tool dependencies match published advisory ranges; the Astro major constraint prevents the full patched upgrade.",
+      "fix": "Upgrade Astro and MDX together, refresh compatible dependencies and Wrangler, require Node >=22.23.4, and preserve HTML whitespace with compressHTML: true. All 127 ranges across the 58 fetched alerts have no remaining installed matches; npm audit reports zero vulnerabilities.",
+      "tags": [
+        "security",
+        "dependencies",
+        "astro7"
+      ],
+      "related_bugs": [
+        "bug-004"
+      ],
+      "occurrences": 1,
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "bug-009",
+      "timestamp": "2026-11-30",
+      "error_message": "browserType.launch: Executable does not exist for chromium_headless_shell-1255",
+      "file": "local Playwright verification setup",
+      "root_cause": "The refreshed Playwright lockfile version needs a newer Chromium binary than the local cache contains.",
+      "fix": "Install the matching Chromium using the project Playwright CLI; use a temporary PLAYWRIGHT_BROWSERS_PATH for isolated verification.",
+      "tags": [
+        "verification",
+        "playwright"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "bug-010",
+      "timestamp": "2026-11-30",
+      "error_message": "Baseline comparison reported 8 link differences across support pages",
+      "file": "temporary baseline comparison harness (not application code)",
+      "root_cause": "The support language switch resolves URLs against location.origin; separate baseline and updated servers use different localhost ports.",
+      "fix": "Normalize each pages own origin before comparing links. Repeated all 184 comparisons: zero content, metadata, link, SVG or geometry differences; no browser or HTTP errors.",
+      "tags": [
+        "verification",
+        "baseline-comparison"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-11-30"
     }
   ]
 }

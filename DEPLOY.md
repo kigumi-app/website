@@ -3,22 +3,46 @@
 For the bilingual interactive support walkthrough, its content sources, routes,
 and checks, see [Support walkthrough maintenance](docs/support-showcase.md).
 
-The site is an Astro 5 static build. Hosting target: **Cloudflare Pages**,
-git-connected, auto-deploy on push to `main`. Writing a markdown file in
-`src/content/essays/` and pushing is the entire publish workflow.
+The site is an Astro 7 static build. The current deployment configuration is
+**Cloudflare Workers Static Assets**, defined in `wrangler.jsonc`. The Worker in
+`worker/index.js` only handles language selection on the homepage; other routes
+are served from `dist/`. Blog sources live in `src/content/blog/`.
 
-## Build settings (Cloudflare Pages dashboard)
+## Current build settings
 
 | Setting | Value |
 |---|---|
-| Framework preset | Astro |
+| Install command | `npm ci` |
 | Build command | `npm run build` |
-| Build output directory | `dist` |
+| Production deploy command | `npx wrangler deploy` |
+| Branch preview command | `npx wrangler preview` |
+| Static asset directory | `dist` |
 | Root directory | *(blank — project is the repo root)* |
-| Environment variable | `NODE_VERSION` = `22` |
+| Node version | `22.23.4` (from `.nvmrc`) |
 
-Cloudflare's build image does **not** provide Node 25. `NODE_VERSION=22` is required —
-Astro 6 needs Node ≥ 22.12; the build fails without it. `.nvmrc` pins it locally.
+Astro and MDX require Node **≥22.23.4**. Use the same version locally and in
+Cloudflare builds. If the dashboard sets `NODE_VERSION`, set it to `22.23.4` or a
+newer supported Node 22 patch; an older dashboard override can defeat `.nvmrc`.
+Confirm the Node version in the branch-preview build log before merging.
+
+Run `npm run check` and `npm run build` sequentially: both write Astro's cache.
+The unchanged baseline at `08a7047` has 11 type-check errors (tracked in
+`.wolf/buglog.json`, bug-004); compare diagnostics rather than treating an
+unchanged failure as a new regression. After upgrading Playwright, install its
+matching Chromium with `npx playwright install chromium`, then run the
+[support browser checks](docs/support-showcase.md#local-checks).
+
+For dependency updates, run `npm audit`, inspect all copies of flagged packages
+in `package-lock.json`, and compare rendered pages against a fresh build of the
+PR's base. The tracked `reference/` predates accepted site changes and must not
+be reset to hide differences. Review and production publication remain separate.
+
+## Historical Pages migration notes
+
+The checklist below describes the earlier GitHub Pages → Cloudflare Pages
+migration. It is retained for history, not as the current Workers deployment or
+rollback procedure. Do not execute its DNS or repository changes for a
+dependency update. The older essay paths below also predate `src/content/blog/`.
 
 ## One-time setup + DNS cutover (must be done in a browser — Claude Code cannot)
 

@@ -48,6 +48,8 @@ const page404Anglaise = {
 export default defineConfig({
   site,
   output: "static",
+  // Conserver les espaces entre éléments en ligne après la migration Astro 7.
+  compressHTML: true,
   integrations: [
     mdx(),
     page404Anglaise,
