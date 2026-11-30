@@ -41,6 +41,19 @@ try{
  for(const route of ['/','/cas-usages/','/en/','/en/use-cases/']){await page.goto(base+route);await page.locator('.questionnaire-entry').click();await page.locator('[data-scenario="known"]').waitFor();report.entryLinks++;}
  for(const route of ['/direction-commerciale/','/en/sales/','/qualite-conformite/','/en/quality-compliance/']){await page.goto(base+route);await page.locator('#cas-questionnaires a').click();await page.locator('[data-scenario="known"]').waitFor();report.entryLinks++;}
  await page.goto(base+'/');await page.locator('.questionnaire-entry').screenshot({path:new URL('homepage-entry.png',evidence).pathname});
+ // Corrupt the embedded corpus to ensure it cannot create an executable link.
+ const adversarial=await browser.newPage();
+ await adversarial.route(base+'/questionnaires-commerciaux/',async route=>{
+  const response=await route.fetch();let body=await response.text();
+  body=body.replace(/(<script[^>]+id="questionnaire-data"[^>]*>)([\s\S]*?)(<\/script>)/,(_,start,json,end)=>{
+   const payload=JSON.parse(json);payload.data.scenarios[0].source.fr='javascript:globalThis.questionnaireInjected=true';
+   return start+JSON.stringify(payload).replace(/</g,'\\u003c')+end;
+  });await route.fulfill({response,body});
+ });
+ await adversarial.goto(base+'/questionnaires-commerciaux/');await adversarial.locator('[data-step="sources"]').click();
+ assert.equal(await adversarial.locator('#q-source').getAttribute('href'),'/');
+ assert.equal(await adversarial.evaluate(()=>globalThis.questionnaireInjected),undefined);
+ await adversarial.close();report.securityTests=1;
  assert.deepEqual(report.errors,[]);assert.deepEqual(report.httpErrors,[]);report.pass=true;
 }catch(error){report.pass=false;report.failure=error.stack;throw error;}
 finally{await writeFile(new URL('results.json',evidence),JSON.stringify(report,null,2)+'\n');await browser.close();console.log(JSON.stringify(report));}

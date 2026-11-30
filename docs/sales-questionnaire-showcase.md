@@ -42,6 +42,11 @@ The booking link uses the existing `AGENDA` constant; email is Julien's confirme
 address. No visitor input, file upload, model call, analytics collector or private
 pilot endpoint is used.
 
+Evidence links are selected from a fixed set of same-site destinations. The
+publication security scan identified a direct page-data-to-link assignment; it
+was replaced with literal allowlisted routes. A browser regression test corrupts
+the embedded source URL with a `javascript:` value and verifies the safe fallback.
+
 ## Evidence and claims
 
 The internal pilot lives in `kigumi-app/company`, under

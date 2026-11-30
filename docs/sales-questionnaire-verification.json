@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-11-30T18:57:48.942Z",
+  "checkedAt": "2026-11-30T20:37:37.455Z",
   "build": "passed: 50 pages",
   "questionnaire": {
-    "checkedAt": "2026-11-30T18:56:18.349Z",
+    "checkedAt": "2026-11-30T20:36:54.149Z",
     "steps": 60,
     "decisions": 20,
     "layouts": 40,
@@ -10,6 +10,7 @@
     "noJS": 10,
     "errors": [],
     "httpErrors": [],
+    "securityTests": 1,
     "pass": true
   },
   "supportRegression": {
@@ -47,5 +48,6 @@
       "questionnaires-commerciaux/index.html",
       "questionnaires-commerciaux/lecture/index.html"
     ]
-  }
+  },
+  "securityFix": "Evidence destinations restricted to literal same-site routes; corrupted javascript URL regression passed"
 }
