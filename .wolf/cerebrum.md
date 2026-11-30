@@ -62,6 +62,8 @@
 
 ## Do-Not-Repeat
 
+- [2026-11-30] Astro 7 auto-backgrounds preview for detected coding agents, but not ordinary CI shells. Pass `--background` explicitly when subsequent commands must run, and stop it in an EXIT trap. (bug-011)
+
 <!-- Format: [YYYY-MM-DD] Description of what went wrong and what to do instead. -->
 
 - [2026-05-18] Do not copy malformed CSS verbatim expecting parity — Astro's

@@ -52,3 +52,4 @@ Applied the document feedback to the French and English home, About, Method and 
 
 | 22:26 | Enabled automatic Dependabot security updates; added weekly update and CI definitions; fixed schema/config/navigation typing | GitHub settings, .github/, astro.config.mjs, src/ | Type check: 0 errors, 0 warnings, 12 hints; branch gates pending verified hosted checks | ~2500 |
 | 22:32 | Validated YAML, type checking, production build and bilingual browser suite | .github/, src/, astro.config.mjs | 0 errors/0 warnings; 46 pages; 112 states, 106 choices, 58 dialogs and 60 layouts pass | ~1800 |
+| 22:36 | Diagnosed hosted preview startup blocking the browser step; added explicit --background | .github/workflows/website-checks.yml | Agent auto-detection differs from GitHub runners; rerunning hosted validation | ~900 |

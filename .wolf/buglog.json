@@ -160,6 +160,22 @@
       "related_bugs": [],
       "occurrences": 1,
       "last_seen": "2026-11-30"
+    },
+    {
+      "id": "bug-011",
+      "timestamp": "2026-11-30",
+      "error_message": "Hosted browser-test step stays on astro preview before executing tests",
+      "file": ".github/workflows/website-checks.yml",
+      "root_cause": "Astro 7 automatically backgrounds preview only when an agent is detected. Local agent validation returned immediately, but the normal GitHub runner kept preview in the foreground.",
+      "fix": "Pass --background explicitly and retain the EXIT trap running preview stop; do not rely on agent auto-detection in CI.",
+      "tags": [
+        "ci",
+        "astro7",
+        "playwright"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-11-30"
     }
   ]
 }

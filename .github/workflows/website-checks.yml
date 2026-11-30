@@ -44,7 +44,7 @@ jobs:
         shell: bash
         run: |
           trap 'npm run preview -- stop' EXIT
-          npm run preview -- --host 127.0.0.1 --port 4328
+          npm run preview -- --background --host 127.0.0.1 --port 4328
           curl --fail --silent --show-error --retry 20 --retry-connrefused --retry-delay 1 http://127.0.0.1:4328/ > /dev/null
           npm run test:support
       - name: Save browser evidence
