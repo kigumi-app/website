@@ -54,6 +54,8 @@ The required checks on `main` are:
   development and unknown scopes, starting at low severity.
 - `Analyze (javascript-typescript)` and `Analyze (python)`: the existing CodeQL
   analyses.
+- `CodeQL`: the code-scanning result gate, separate from successful execution
+  of the analysis jobs, so reported findings can block a merge.
 - `Workers Builds: kigumi-website`: Cloudflare's branch build.
 
 Branches must be up to date with `main`, and the existing one-review requirement
