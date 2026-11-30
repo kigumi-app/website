@@ -20,6 +20,9 @@
 
 ## Key Learnings
 
+- [2026-11-30] Astro 7 schema types should import `z` from `astro/zod`; the legacy virtual `astro:schema` value does not expose a namespace for `z.infer`. Fixing that import restores downstream inference. The previous 11-error baseline is resolved: type checking must now pass.
+- [2026-11-30] CI job names are required-check identifiers. Keep workflow jobs and main protection in sync, bind checks to their actual GitHub App IDs, and verify hosted success before enforcing new names. Existing administrator bypass is preserved.
+
 - [2026-11-30] Astro 7.4.13 and MDX 8.1.6 require Node >=22.23.4. Preserve Astro 6 inline spacing with explicit `compressHTML: true`; Astro 7 defaults to JSX whitespace rules. Current hosting is Workers Static Assets (`wrangler.jsonc`), not the historical Pages checklist.
 - [2026-11-30] Security checks must inspect every lockfile copy and every advisory version range. Wrangler/Miniflare and Astro can resolve different Sharp/Undici versions; one patched copy is insufficient.
 

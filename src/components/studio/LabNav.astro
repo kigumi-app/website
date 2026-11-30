@@ -11,7 +11,7 @@ interface Props {
 const { courant } = Astro.props;
 const langue = langueDe(Astro.url.pathname);
 const t = ui(langue).lab;
-const ENTREES = [
+const ENTREES: Array<{ id: Props["courant"] | "articles"; libelle: string; href: string }> = [
   { id: "presentation", libelle: t.presentation, href: lien("/lab/harness/", langue) },
   { id: "fonctionnement", libelle: t.fonctionnement, href: lien("/lab/harness/fonctionnement/", langue) },
 ];

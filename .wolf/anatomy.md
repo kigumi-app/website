@@ -59,3 +59,11 @@
 - `scripts/test-support.mjs` — bilingual state, choice, evidence, responsive and no-JavaScript browser checks (~2K tokens).
 - `scripts/reference.mjs` — whole-site browser structure and screenshot comparison (~2K tokens); tracked baseline predates current main.
 - `wrangler.jsonc`, `worker/index.js` — static asset deployment and homepage language redirect.
+
+## Security gates (2026-11-30)
+
+- `.github/dependabot.yml` — weekly npm and pinned GitHub Actions updates; compatible Astro upgrades grouped, majors reviewed separately.
+- `.github/workflows/website-checks.yml` — clean install, all-scope audit, type check, static build and existing support browser suite.
+- `.github/workflows/dependency-review.yml` — block newly introduced vulnerable dependencies in every scope without posting PR comments.
+- `src/lib/cas.ts` — validated use-case/role schemas, inferred types and bilingual projections.
+- `src/components/studio/LabNav.astro` — typed optional article navigation for the lab.

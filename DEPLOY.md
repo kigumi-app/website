@@ -26,9 +26,9 @@ newer supported Node 22 patch; an older dashboard override can defeat `.nvmrc`.
 Confirm the Node version in the branch-preview build log before merging.
 
 Run `npm run check` and `npm run build` sequentially: both write Astro's cache.
-The unchanged baseline at `08a7047` has 11 type-check errors (tracked in
-`.wolf/buglog.json`, bug-004); compare diagnostics rather than treating an
-unchanged failure as a new regression. After upgrading Playwright, install its
+Both commands must pass. The 11 historical type errors recorded in
+`.wolf/buglog.json` (bug-004) are resolved; do not suppress diagnostics or restore
+an allowed-error baseline. After upgrading Playwright, install its
 matching Chromium with `npx playwright install chromium`, then run the
 [support browser checks](docs/support-showcase.md#local-checks).
 
@@ -36,6 +36,37 @@ For dependency updates, run `npm audit`, inspect all copies of flagged packages
 in `package-lock.json`, and compare rendered pages against a fresh build of the
 PR's base. The tracked `reference/` predates accepted site changes and must not
 be reset to hide differences. Review and production publication remain separate.
+
+## Security maintenance and merge checks
+
+Automatic Dependabot security-update PRs are enabled in the repository settings.
+`.github/dependabot.yml` also schedules npm and GitHub Actions updates every
+Monday at 09:00 Europe/Paris. Compatible Astro/integration updates are grouped;
+routine major upgrades remain separate review PRs. Astro security fixes may be
+grouped across a major upgrade when needed. No automatic merging is configured.
+
+The required checks on `main` are:
+
+- `Website checks`: `npm ci`, an all-scope vulnerability audit, type checking,
+  static build and the bilingual support browser suite. Browser evidence is
+  retained for seven days as a GitHub Actions artifact.
+- `Dependency review`: rejects newly introduced vulnerable packages in runtime,
+  development and unknown scopes, starting at low severity.
+- `Analyze (javascript-typescript)` and `Analyze (python)`: the existing CodeQL
+  analyses.
+- `Workers Builds: kigumi-website`: Cloudflare's branch build.
+
+Branches must be up to date with `main`, and the existing one-review requirement
+still applies. A PR predating these workflows must update its branch after they
+merge so that the required checks can run. Check names are part of the branch
+protection configuration: update both together if renaming a job. Required
+checks are bound to their GitHub App providers. Existing administrator bypass
+behavior is unchanged.
+
+The workflows use read-only repository tokens, do not persist checkout
+credentials, pin external actions to commit SHAs, and run PR code through
+`pull_request` rather than `pull_request_target`. Dependency-review results are
+written to the check summary, not posted as PR comments.
 
 ## Historical Pages migration notes
 
