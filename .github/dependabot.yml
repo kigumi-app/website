@@ -1,0 +1,42 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "09:00"
+      timezone: Europe/Paris
+    open-pull-requests-limit: 5
+    groups:
+      astro-compatible:
+        patterns:
+          - astro
+          - "@astrojs/*"
+        update-types:
+          - minor
+          - patch
+      other-compatible:
+        patterns:
+          - "*"
+        exclude-patterns:
+          - astro
+          - "@astrojs/*"
+        update-types:
+          - minor
+          - patch
+      astro-security:
+        applies-to: security-updates
+        patterns:
+          - astro
+          - "@astrojs/*"
+    # Major version updates remain separate review PRs, not ignored updates.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "09:00"
+      timezone: Europe/Paris
+    open-pull-requests-limit: 5
+

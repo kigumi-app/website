@@ -1,0 +1,58 @@
+name: Website CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: website-ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  website:
+    name: Website checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      ASTRO_TELEMETRY_DISABLED: "1"
+    steps:
+      - name: Check out source
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Set up Node
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci --no-fund
+      - name: Audit all dependency scopes
+        run: npm audit --audit-level=low
+      - name: Check types
+        run: npm run check
+      # Astro check and build share generated state; keep them sequential.
+      - name: Build static site
+        run: npm run build
+      - name: Install Chromium
+        run: npx --no-install playwright install --with-deps chromium
+      - name: Test bilingual support walkthrough
+        shell: bash
+        run: |
+          trap 'npm run preview -- stop' EXIT
+          npm run preview -- --background --host 127.0.0.1 --port 4328
+          curl --fail --silent --show-error --retry 20 --retry-connrefused --retry-delay 1 http://127.0.0.1:4328/ > /dev/null
+          npm run test:support
+      - name: Save browser evidence
+        if: ${{ always() }}
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: support-browser-evidence
+          path: support-evidence/
+          if-no-files-found: ignore
+          retention-days: 7
+

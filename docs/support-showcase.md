@@ -86,9 +86,11 @@ Validation on 2026-11-30: production build passed. Browser checks passed for 112
 localized states, 106 choices, 58 evidence dialogs, 60 layout combinations, eight
 entry links and 112 static reading states, with no browser or HTTP errors.
 
-`npm run check` has 11 existing errors, reproduced in the unchanged base checkout
-(Astro config parameter types, schema namespace typing, inferred parameters and
-LabNav's literal union). This integration adds no type-check errors. The tracked
+The original integration validation reproduced 11 type-check errors in its base
+checkout. The security-gates follow-up fixes the Astro config types, schema
+import and LabNav entry type; `npm run check` must now pass with zero errors.
+The [required security checks](../DEPLOY.md#security-maintenance-and-merge-checks)
+also run this browser suite on every PR. The tracked
 `reference/` predates other accepted website changes, so its differences are not
 all caused by this work. Comparing generated HTML against the current base shows
 only the eight intended existing pages changed, plus the two new reading routes.

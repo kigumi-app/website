@@ -3,7 +3,7 @@
 // blocs.py vérifiait ces règles à la génération. En schéma Zod, elles sont
 // vérifiées au build : un cas sans mesure fait échouer la construction au lieu
 // d'attendre qu'on pense à lancer un script.
-import { z } from "astro:schema";
+import { z } from "astro/zod";
 import brut from "../data/cas.json";
 
 /** L'apostrophe typographique est la bonne en français, et c'est ce que

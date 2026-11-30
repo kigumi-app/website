@@ -15,7 +15,9 @@ const blogPublie = fs.existsSync(dossierBlog) && fs.readdirSync(dossierBlog)
 // Les paires d'adresses français ↔ anglais, lues aux mêmes sources que
 // src/lib/i18n.ts : chaque page du sitemap déclare son équivalent.
 const site = "https://kigumi.app";
+/** @param {string} f */
 const lire = (f) => JSON.parse(fs.readFileSync(new URL(f, import.meta.url), "utf8"));
+/** @type {typeof import("./src/data/cas.json")} */
 const cas = lire("./src/data/cas.json");
 const paires = [
   ...lire("./src/data/adresses.json").paires,
@@ -32,6 +34,7 @@ for (const [fr, en] of paires) {
 // Cloudflare sert, pour une adresse introuvable, le 404.html le plus proche
 // dans l'arborescence. Astro n'écrit 404.html qu'à la racine : la page d'erreur
 // anglaise sortirait en en/404/index.html, et /en/… retomberait sur la française.
+/** @type {import("astro").AstroIntegration} */
 const page404Anglaise = {
   name: "page-404-anglaise",
   hooks: {
