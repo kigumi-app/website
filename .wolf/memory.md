@@ -41,3 +41,9 @@ not acted on — out of migration scope).
 ## 2026-10-20 Website feedback implementation
 
 Applied the document feedback to the French and English home, About, Method and Working together pages on `codex/website-document-feedback`, based on `origin/main` at `8e12ec8`. Existing four-stage method retained; process discovery and post-deployment support clarified. Adaptations to changed processes remain subject to scope agreement. No publication performed. Production build passes. Browser checks cover 32 page/viewport/mode combinations with no link, image, runtime or overflow errors. Fresh builds of the base and update differ only on the eight intended HTML pages. Type checking reproduces the same 11 errors on untouched base; the repository reference is older than current main and reports historical differences. Shared voice feedback is recorded only in the company calibration log.
+
+## 2026-11-30 Dependency security update
+
+| 22:09 | Created isolated security branch from main 08a7047; read current runbook and confirmed 58 alerts across 16 packages | package.json, package-lock.json | Baseline verification started; no production mutation | ~2000 |
+| 22:12 | Updated Astro/MDX, RSS/sitemap, Wrangler and compatible transitives; pinned Node 22.23.4 and preserved HTML spacing | manifests, config | Audit: zero vulnerabilities; all 127 ranges for 58 alerts clear; build passes; same 11 baseline type errors | ~3000 |
+| 22:16 | Verified 46 routes in 184 viewport/theme comparisons, RSS and sitemaps, support suite and Workers packaging | local verification artifacts | No content/layout regressions or browser/HTTP errors; Workers dry-run passes | ~2000 |

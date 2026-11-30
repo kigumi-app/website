@@ -20,6 +20,9 @@
 
 ## Key Learnings
 
+- [2026-11-30] Astro 7.4.13 and MDX 8.1.6 require Node >=22.23.4. Preserve Astro 6 inline spacing with explicit `compressHTML: true`; Astro 7 defaults to JSX whitespace rules. Current hosting is Workers Static Assets (`wrangler.jsonc`), not the historical Pages checklist.
+- [2026-11-30] Security checks must inspect every lockfile copy and every advisory version range. Wrangler/Miniflare and Astro can resolve different Sharp/Undici versions; one patched copy is insufficient.
+
 - [2026-10-20] The current bilingual Studio website is in this Astro repository, `kigumi-app/website`. `Studio/website/build.sh` is the older implementation. Check `src/pages/` before applying website feedback. Shared voice and calibration remain in the company repository.
 - [2026-10-20] Run `npm run check` and `npm run build` sequentially: both write `.astro/` and concurrent runs can race on `content-assets.mjs.tmp`. An isolated checkout also needs its own dependency cache; a symlink to another checkout can cause Vite permission failures.
 
