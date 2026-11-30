@@ -62,8 +62,8 @@ Branches must be up to date with `main`, and the existing one-review requirement
 still applies. A PR predating these workflows must update its branch after they
 merge so that the required checks can run. Check names are part of the branch
 protection configuration: update both together if renaming a job. Required
-checks are bound to their GitHub App providers. Existing administrator bypass
-behavior is unchanged.
+checks are bound to their GitHub App providers. The existing branch lock and
+administrator bypass behavior are unchanged.
 
 The workflows use read-only repository tokens, do not persist checkout
 credentials, pin external actions to commit SHAs, and run PR code through

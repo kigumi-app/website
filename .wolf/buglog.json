@@ -176,6 +176,21 @@
       "related_bugs": [],
       "occurrences": 1,
       "last_seen": "2026-11-30"
+    },
+    {
+      "id": "bug-012",
+      "timestamp": "2026-11-30",
+      "error_message": "PATCH required_status_checks returns 404: Required status checks not enabled",
+      "file": "GitHub main branch protection API",
+      "root_cause": "GitHub only patches an existing status-check protection configuration; the branch had review protection but status checks were disabled.",
+      "fix": "Read and preserve the complete existing protection configuration, enable required_status_checks with the full PUT branch-protection endpoint, then independently compare every previous field. Six app-bound checks and strict up-to-date enforcement verified; all other protections, including the branch lock and administrator bypass, are unchanged.",
+      "tags": [
+        "github",
+        "branch-protection"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-11-30"
     }
   ]
 }
