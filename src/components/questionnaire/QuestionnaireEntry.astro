@@ -1,0 +1,14 @@
+---
+import {langueDe,lien} from '../../lib/i18n';
+const lang=langueDe(Astro.url.pathname);
+---
+<a class="questionnaire-entry" href={lien('/questionnaires-commerciaux/',lang)}>
+ <div><p class="who">{lang==='fr'?'Parcours interactif · Direction commerciale et technique':'Interactive walkthrough · Sales and technical leaders'}</p><h3>{lang==='fr'?'Les questionnaires commerciaux mobilisent encore vos experts.':'Sales questionnaires still take up your experts’ time.'}</h3><p>{lang==='fr'?'Réponses connues, sources périmées, engagements à vérifier. Explorez ce qui se prépare et ce qui reste à décider.':'Known answers, outdated sources, commitments to check. Explore what can be prepared and what still needs a decision.'}</p><span class="go">{lang==='fr'?'Explorer le workflow avant-vente':'Explore the presales workflow'}</span></div>
+ <svg viewBox="0 0 360 150" role="img" aria-label={lang==='fr'?'Questionnaire, sources, revue humaine, réponse':'Questionnaire, sources, human review, response'}>
+  <g fill="none" stroke="currentColor"><path d="M103 35h43m63 0h43M300 59v51H180"/><rect x="6" y="10" width="97" height="50" rx="5"/><rect x="146" y="10" width="63" height="50" rx="5"/><rect x="252" y="10" width="102" height="50" rx="5" stroke-dasharray="4 3"/><rect x="76" y="85" width="104" height="50" rx="5"/></g>
+  <g text-anchor="middle" fill="currentColor" font-size="14"><text x="55" y="40">Questionnaire</text><text x="177" y="40">Sources</text><text x="303" y="40">{lang==='fr'?'Revue':'Review'}</text><text x="128" y="115">{lang==='fr'?'Réponse':'Response'}</text></g>
+ </svg>
+</a>
+<style>
+ .questionnaire-entry{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:40px;padding:30px;border:1px solid var(--border);border-radius:8px;margin-top:24px;text-decoration:none;color:var(--text-primary);background:var(--surface)}.questionnaire-entry:hover{border-color:var(--accent)}.questionnaire-entry h3{font-size:1.35rem;margin:10px 0}.questionnaire-entry p:not(.who){color:var(--text-secondary);max-width:720px;font-size:1rem;line-height:1.6}.questionnaire-entry .who{font-size:.8125rem;color:var(--accent)}.questionnaire-entry .go{color:var(--accent);font-size:.9375rem;display:block;margin-top:20px}.questionnaire-entry svg{align-self:center;width:100%;height:auto;color:var(--accent)}@media(max-width:760px){.questionnaire-entry{grid-template-columns:1fr;padding:24px;gap:26px}.questionnaire-entry svg{max-width:340px;justify-self:center}}
+</style>

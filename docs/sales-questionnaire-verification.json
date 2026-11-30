@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-11-30T18:57:48.942Z",
+  "build": "passed: 50 pages",
+  "questionnaire": {
+    "checkedAt": "2026-11-30T18:56:18.349Z",
+    "steps": 60,
+    "decisions": 20,
+    "layouts": 40,
+    "entryLinks": 8,
+    "noJS": 10,
+    "errors": [],
+    "httpErrors": [],
+    "pass": true
+  },
+  "supportRegression": {
+    "checkedAt": "2026-11-30T18:56:23.036Z",
+    "states": 112,
+    "choices": 106,
+    "dialogs": 58,
+    "layouts": 60,
+    "entryLinks": 8,
+    "staticStates": 112,
+    "errors": [],
+    "external": [],
+    "httpErrors": [],
+    "pass": true
+  },
+  "typecheck": {
+    "errors": 11,
+    "status": "unchanged baseline errors"
+  },
+  "published": false,
+  "htmlScope": {
+    "changed": [
+      "cas-usages/index.html",
+      "direction-commerciale/index.html",
+      "en/index.html",
+      "en/quality-compliance/index.html",
+      "en/sales/index.html",
+      "en/use-cases/index.html",
+      "index.html",
+      "qualite-conformite/index.html"
+    ],
+    "added": [
+      "en/sales-questionnaires/index.html",
+      "en/sales-questionnaires/read/index.html",
+      "questionnaires-commerciaux/index.html",
+      "questionnaires-commerciaux/lecture/index.html"
+    ]
+  }
+}
