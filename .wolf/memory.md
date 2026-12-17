@@ -56,3 +56,5 @@ Applied the document feedback to the French and English home, About, Method and 
 | 22:39 | All six hosted checks passed; enabled strict required checks bound to their actual GitHub Apps | GitHub main protection | Independent GET verifies checks and unchanged review, lock, administrator, force-push and deletion settings | ~1200 |
 
 Security prevention complete: automatic security PRs are enabled; PR #17 contains weekly dependency updates, read-only pinned-action workflows, passing type checks and browser regression coverage. Main now requires the six verified checks and an up-to-date branch. Workflow files and weekly update scheduling await the PR merge. No production merge performed.
+
+| 11:01 | Legal notice completed (GDPR rights, CNIL, cookies); bilingual privacy policy added; publisher phone and prospecting deliberately left out | src/pages/, src/data/adresses.json, src/lib/i18n.ts, Footer.astro | check 0 errors, 48 pages built, no broken links | ~4000 |
