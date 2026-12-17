@@ -25,6 +25,9 @@
     "@astrojs/check": "^0.9.12",
     "playwright": "^1.49.0",
     "typescript": "^5.8.0",
-    "wrangler": "^4.169.1"
+    "wrangler": "^4.175.0"
+  },
+  "overrides": {
+    "css-what": "^8.1.0"
   }
 }
