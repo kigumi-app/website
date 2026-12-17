@@ -23,7 +23,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "playwright": "^1.49.0",
+    "playwright": "^1.66.0",
     "typescript": "^5.8.0",
     "wrangler": "^4.175.0"
   },
