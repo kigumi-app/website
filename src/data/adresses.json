@@ -8,6 +8,7 @@
     ["/a-propos/", "/en/about/"],
     ["/confiance/", "/en/trust/"],
     ["/mentions-legales/", "/en/legal-notice/"],
+    ["/politique-de-confidentialite/", "/en/privacy-policy/"],
     ["/lab/", "/en/lab/"],
     ["/lab/harness/", "/en/lab/harness/"],
     ["/lab/harness/fonctionnement/", "/en/lab/harness/how-it-works/"],

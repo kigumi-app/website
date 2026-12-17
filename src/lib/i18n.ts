@@ -63,7 +63,7 @@ export const UI = {
     pied: {
       cas: "Cas d’usages", tousLesCas: "Tous les cas",
       kigumi: "Kigumi", methode: "Notre méthode", travailler: "Travailler ensemble", aPropos: "À propos", blog: "Blog", lab: "Lab",
-      confiance: "Confiance", donnees: "Données et sécurité", aiAct: "AI Act", mentions: "Mentions légales",
+      confiance: "Confiance", donnees: "Données et sécurité", aiAct: "AI Act", mentions: "Mentions légales", confidentialite: "Politique de confidentialité",
       contact: "Contact",
       signature: "Studio d’automatisation de processus par agents IA pour PME et ETI.",
     },
@@ -85,7 +85,7 @@ export const UI = {
     pied: {
       cas: "Use cases", tousLesCas: "All use cases",
       kigumi: "Kigumi", methode: "Our method", travailler: "Working together", aPropos: "About", blog: "Blog", lab: "Lab",
-      confiance: "Trust", donnees: "Data and security", aiAct: "AI Act", mentions: "Legal notice",
+      confiance: "Trust", donnees: "Data and security", aiAct: "AI Act", mentions: "Legal notice", confidentialite: "Privacy policy",
       contact: "Contact",
       signature: "Process automation studio using AI agents, for small and mid-sized companies.",
     },
